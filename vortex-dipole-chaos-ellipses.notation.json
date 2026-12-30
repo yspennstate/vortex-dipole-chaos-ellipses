@@ -1,0 +1,634 @@
+{
+  "labels": {
+    "e:F": [
+      "1.2",
+      "2",
+      "equation.1.2"
+    ],
+    "e:R": [
+      "2.6",
+      "6",
+      "equation.2.6"
+    ],
+    "e:costs": [
+      "2.3",
+      "4",
+      "equation.2.3"
+    ],
+    "e:gapdot": [
+      "7.4",
+      "15",
+      "equation.7.4"
+    ],
+    "e:pairs": [
+      "2.2",
+      "4",
+      "equation.2.2"
+    ],
+    "e:system": [
+      "1.1",
+      "1",
+      "equation.1.1"
+    ],
+    "l:bump": [
+      "5.1",
+      "11",
+      "theorem.5.1"
+    ],
+    "l:cross": [
+      "2.1",
+      "5",
+      "theorem.2.1"
+    ],
+    "l:fill": [
+      "4.1",
+      "9",
+      "theorem.4.1"
+    ],
+    "l:graph": [
+      "8.1",
+      "16",
+      "theorem.8.1"
+    ],
+    "l:height": [
+      "7.1",
+      "14",
+      "theorem.7.1"
+    ],
+    "l:orbit": [
+      "2.2",
+      "5",
+      "theorem.2.2"
+    ],
+    "l:transfer": [
+      "6.2",
+      "13",
+      "theorem.6.2"
+    ],
+    "l:unique": [
+      "5.2",
+      "11",
+      "theorem.5.2"
+    ],
+    "p:coding": [
+      "3.1",
+      "7",
+      "theorem.3.1"
+    ],
+    "p:connect": [
+      "2.6",
+      "6",
+      "theorem.2.6"
+    ],
+    "p:gaps": [
+      "5.3",
+      "12",
+      "theorem.5.3"
+    ],
+    "p:horseshoe": [
+      "6.1",
+      "13",
+      "theorem.6.1"
+    ],
+    "p:limit": [
+      "7.2",
+      "14",
+      "theorem.7.2"
+    ],
+    "p:vertical": [
+      "4.2",
+      "9",
+      "theorem.4.2"
+    ],
+    "par:Q": [
+      "7",
+      "14",
+      "section*.15"
+    ],
+    "par:Ssig": [
+      "8",
+      "17",
+      "section*.19"
+    ],
+    "par:arcs": [
+      "2",
+      "4",
+      "section*.5"
+    ],
+    "par:calib": [
+      "4",
+      "11",
+      "section*.11"
+    ],
+    "par:chain": [
+      "2",
+      "5",
+      "section*.6"
+    ],
+    "par:cuts": [
+      "3",
+      "7",
+      "section*.8"
+    ],
+    "par:d": [
+      "2.1",
+      "6",
+      "section*.7"
+    ],
+    "par:g": [
+      "2",
+      "4",
+      "section*.3"
+    ],
+    "par:h": [
+      "7",
+      "14",
+      "section*.13"
+    ],
+    "par:layer": [
+      "7",
+      "15",
+      "section*.17"
+    ],
+    "par:legs": [
+      "7",
+      "15",
+      "section*.16"
+    ],
+    "par:limit": [
+      "7",
+      "16",
+      "section*.18"
+    ],
+    "par:param": [
+      "1.1",
+      "2",
+      "section*.2"
+    ],
+    "par:sect": [
+      "7",
+      "14",
+      "section*.14"
+    ],
+    "par:space": [
+      "5",
+      "11",
+      "section*.12"
+    ],
+    "par:step": [
+      "4",
+      "10",
+      "section*.10"
+    ],
+    "par:system": [
+      "1",
+      "1",
+      "section*.1"
+    ],
+    "s:action": [
+      "2",
+      "4",
+      "section.2"
+    ],
+    "s:coding": [
+      "3",
+      "7",
+      "section.3"
+    ],
+    "s:dipole": [
+      "7",
+      "14",
+      "section.7"
+    ],
+    "s:ellipse": [
+      "4",
+      "8",
+      "section.4"
+    ],
+    "s:generic": [
+      "5",
+      "11",
+      "section.5"
+    ],
+    "s:horseshoe": [
+      "6",
+      "13",
+      "section.6"
+    ],
+    "s:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "s:proofs": [
+      "8",
+      "16",
+      "section.8"
+    ],
+    "t:ellipse": [
+      "1.1",
+      "2",
+      "theorem.1.1"
+    ]
+  },
+  "pdf": "980e2f6d30d64ae83d65ad35180ed15f3548fd7d096147c11342082cf7bdfb3a",
+  "review": {
+    "items": {
+      "64:\\bigcup@s:horseshoe": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:C^0": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:C^1": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:C^\\infty": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:D^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:F^i": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:F^m": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:F^{4M}": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:F_1^m": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:F_\\sigma^m": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:K_0^{-2}": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:L^{-1}": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:O": {
+        "reason": "The usual symbols for orders of magnitude; the index names the parameter on which the constant may depend",
+        "row": 0
+      },
+      "70:O_{h_0}": {
+        "reason": "The usual symbols for orders of magnitude; the index names the parameter on which the constant may depend",
+        "row": 0
+      },
+      "70:Q^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:R^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:T_b'": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:T_{b_*}^j": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:X": {
+        "reason": "A bound variable, explained in the sentence where it is used",
+        "row": 0
+      },
+      "70:\\C": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:\\R": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:\\R^2": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:\\Z": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:\\abs": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:\\lambda^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\lambda^3": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\lambda^4": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\mathcalQ^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\mathrm{Id}": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:\\mathrm{const}": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:\\mathsfA_\\epsilon": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:\\mathsfS_\\epsilon": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:\\mathsfc^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\mathsfs^3": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\mathsfz_0": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:\\omega'": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:\\omega_n": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:\\pi": {
+        "reason": "Standard notation: a number set, a class of differentiability, a constant, a norm, a constant function or an operator",
+        "row": 0
+      },
+      "70:\\pi^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\sigma^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\theta^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\varphi_b'": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:\\zeta^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:b^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:c^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:d": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:e_1": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:e_k": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:f'": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:g'": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:g''": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:i": {
+        "reason": "A bound variable, explained in the sentence where it is used",
+        "row": 0
+      },
+      "70:i_n": {
+        "reason": "A bound variable, explained in the sentence where it is used",
+        "row": 0
+      },
+      "70:o": {
+        "reason": "The usual symbols for orders of magnitude; the index names the parameter on which the constant may depend",
+        "row": 0
+      },
+      "70:p_{i+1}": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:q^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:t": {
+        "reason": "A bound variable, explained in the sentence where it is used",
+        "row": 0
+      },
+      "70:target-row-14@e:pairs": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 14
+      },
+      "70:target-row-15@par:arcs": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 15
+      },
+      "70:target-row-17@l:cross": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 17
+      },
+      "70:target-row-18@par:chain": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 18
+      },
+      "70:target-row-19@l:orbit": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 19
+      },
+      "70:target-row-22@p:connect": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 22
+      },
+      "70:target-row-24@par:cuts": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 24
+      },
+      "70:target-row-27@p:vertical": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 27
+      },
+      "70:target-row-29@par:step": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 29
+      },
+      "70:target-row-30@par:step": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 30
+      },
+      "70:target-row-31@par:step": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 31
+      },
+      "70:target-row-35@l:unique": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 35
+      },
+      "70:target-row-36@p:gaps": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 36
+      },
+      "70:target-row-37@p:horseshoe": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 37
+      },
+      "70:target-row-39@l:transfer": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 39
+      },
+      "70:target-row-40@l:transfer": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 40
+      },
+      "70:target-row-42@l:height": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 42
+      },
+      "70:target-row-47@par:Q": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 47
+      },
+      "70:target-row-48@par:Q": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 48
+      },
+      "70:target-row-49@e:gapdot": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 49
+      },
+      "70:target-row-4@e:system": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 4
+      },
+      "70:target-row-53@l:graph": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 53
+      },
+      "70:target-row-54@l:graph": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 54
+      },
+      "70:target-row-55@par:Ssig": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 55
+      },
+      "70:target-row-5@e:system": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 5
+      },
+      "70:target-row-9@t:ellipse": {
+        "reason": "The symbols of this row are introduced in the statement, proof or paragraph which begins at this label",
+        "row": 9
+      },
+      "70:u": {
+        "reason": "A bound variable, explained in the sentence where it is used",
+        "row": 0
+      },
+      "70:u'": {
+        "reason": "A bound variable, explained in the sentence where it is used",
+        "row": 0
+      },
+      "70:u^2": {
+        "reason": "A power, a derivative, an iterate or an inverse of a listed quantity",
+        "row": 0
+      },
+      "70:u_n": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:w": {
+        "reason": "A bound variable, explained in the sentence where it is used",
+        "row": 0
+      },
+      "70:w'": {
+        "reason": "A bound variable, explained in the sentence where it is used",
+        "row": 0
+      },
+      "70:x_0": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:x_1": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:x_n": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:x_{-1}": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:x_{i+1}": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:y_0": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:y_1": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:y_{-1}": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      },
+      "70:y_{i-1}": {
+        "reason": "A listed quantity at another index, for the perturbed table or at a chosen value",
+        "row": 0
+      }
+    },
+    "source": "9fac022efce9449f7b7364025fac916119d8318f7e8ae4d8561b9999d7720c07"
+  },
+  "source": "9fac022efce9449f7b7364025fac916119d8318f7e8ae4d8561b9999d7720c07",
+  "version": "1.0"
+}

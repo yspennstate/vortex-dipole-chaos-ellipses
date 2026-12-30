@@ -1,0 +1,677 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype,longtable,array,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Chaotic motion of a vortex dipole in ellipses and in generic convex domains},pdfauthor={Yitzchak Shmalo}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\abs}[1]{\lvert#1\rvert}
+\usepackage{tikz}
+\title{Chaotic motion of a vortex dipole in ellipses and in generic convex domains}
+\author{Yitzchak Shmalo\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership). Email: \texttt{yitzchak.shmalo@mail.huji.ac.il}}}
+\date{December 30, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Two point vortices of strengths $1$ and $-1$ in a smooth planar domain with positive boundary curvature travel, when close together, as a dipole along straight chords; at the wall they separate, run along it in opposite directions and meet again. We prove that this motion is chaotic in every ellipse with axis ratio at most $3/4$, in all other noncircular ellipses outside a closed discrete set of axis ratios in $(3/4,1)$, and in an open dense set of domains. On each energy level with the vortices close enough, the topological entropy is at least a constant divided by their distance, and every real analytic first integral is a function of the energy. The limiting map is a pensive billiard of Drivas, Glukhovskiy and Khesin. A variational argument gives it a horseshoe under a gap condition, and a fixed point argument without derivatives transfers the horseshoe to the vortices.
+\end{abstract}
+\noindent\textbf{Keywords.} Point vortices; vortex dipole; pensive billiards; topological entropy; nonintegrability; Aubry--Mather theory.
+
+\noindent\textbf{MSC 2020.} 76B47; 37J30; 37C83; 37E40; 37B40.
+
+\section{Introduction}\label{s:intro}
+\leavevmode\phantomsection\label{par:system}%
+Let $\Omega\subset\R^2=\C$ be a bounded simply connected domain whose boundary is a $C^\infty$ curve of positive curvature. We call such a domain a \emph{table}. Let
+\[
+G(z,w)=-\log\abs{z-w}+\gamma(z,w)
+\]
+be $2\pi$ times its Dirichlet Green function, and $B(z)=\gamma(z,z)$, the logarithm of the conformal radius. Two point vortices $P$ and $W$ of strengths $1$ and $-1$ move, after a rescaling of time, by the Kirchhoff--Routh equations \cite{Li}
+\begin{equation}\label{e:system}
+\dot P=J\nabla_PH,\quad\dot W=-J\nabla_WH,\qquad H(P,W)=\tfrac12\bigl(B(P)+B(W)\bigr)-G(P,W),
+\end{equation}
+where $J$ is the rotation by $\pi/2$. The usual convention has the opposite sign and is obtained by a reflection of the plane. The phase space is $\mathcal M=\{(P,W)\in\Omega^2:P\ne W\}$, a connected real analytic manifold on which $H$ is real analytic, whatever the regularity of $\partial\Omega$. We write the energy as $H=\log\sigma$. The solutions exist for all times \cite{FW}, and for small $\sigma$ the distance of $P$ and $W$ in the interior of $\Omega$ is close to $\sigma$.
+
+In a disk the angular momentum is a second integral and the system is integrable. F\'ejoz and Wang \cite{FW} described the motion for small $\sigma$ in general domains and left open whether the dipole is nonintegrable; Drivas, Glukhovskiy and Khesin \cite{DGK} asked for which tables the limiting billiard is integrable.
+
+\subsection{Results}
+We prove that the dipole moves chaotically in most ellipses and in generic tables. Let $\mathcal E_b=\{x_1^2+x_2^2/b^2<1\}$ for $0<b<1$.
+
+\begin{theorem}\label{t:ellipse}
+There is a set $\mathfrak F\subset(3/4,1)$, closed and discrete in $(0,1)$, such that for every $b\in(0,1)\setminus\mathfrak F$ the table $\Omega=\mathcal E_b$ has the following properties, with constants $\sigma_0>0$ and $c_*>0$ depending on $\Omega$.
+\begin{enumerate}
+\item For $0<\sigma<\sigma_0$ there is a compact invariant set of \eqref{e:system} in $\{H=\log\sigma\}$ on which the topological entropy of the time-one map is at least $c_*/\sigma$.
+\item For $0<\sigma<\sigma_0$ the flow has a section in $\{H=\log\sigma\}$ on which an iterate of the first return map, the same iterate for all $\sigma$, has a compact invariant set with the full two-sided shift on two symbols as a continuous factor.
+\item If a real analytic function $I$ on $\mathcal M$ is constant along the solutions, then $dI\wedge dH=0$ on $\mathcal M$.
+\end{enumerate}
+In particular this holds for every $b\in(0,3/4]$.
+\end{theorem}
+
+Thus the closer the two vortices are, the faster the number of distinguishable orbits grows with time, and no real analytic integral is independent of the energy.
+
+\begin{theorem}\label{t:generic}
+The tables with the properties \textup{(1)--(3)} of Theorem~\ref{t:ellipse} contain a set which is open and dense in the $C^\infty$ topology.
+\end{theorem}
+
+The accumulation of exceptional axis ratios at $1$ is not excluded; the disk itself is integrable. We do not know whether $\mathfrak F$ is empty.
+
+\leavevmode\phantomsection\label{par:param}%
+The two theorems come from a statement on the billiard. Parametrize $\partial\Omega$ in the positive direction by $r:\R/4\Z\to\R^2$ with constant speed $Q$, so that $4Q$ is the length of $\partial\Omega$. Let $\mathbf t(x)$ be the unit tangent at $r(x)$, and let $(x,p)\in\mathbb A=\R/4\Z\times(-1,1)$ stand for the flight which leaves $r(x)$ in the inward unit direction $v$ with $v\cdot\mathbf t(x)=p$. If this flight first meets $\partial\Omega$ at $r(s)$, put $c=v\cdot\mathbf t(s)$. The \emph{vortex billiard} is the map
+\begin{equation}\label{e:F}
+F(x,p)=\bigl(s+2-D(c),\,c\bigr),\qquad D(c)=\frac{2c}{\sqrt{1+c^2}} .
+\end{equation}
+The flight is followed by a slide of length $Q(2-D(c))$ along the wall and leaves at the angle at which it came. The map $F$ is a diffeomorphism of $\mathbb A$ which preserves the area $dx\,dp$. An orbit is drawn in Figure~\ref{f:orbit}; Figure~\ref{f:portrait} shows numerical orbits of $F$ from random starting points, and Figure~\ref{f:dipole} compares the motion of two vortices with the billiard.
+
+\begin{theorem}\label{t:billiard}
+For the tables $\mathcal E_b$, $b\in(0,1)\setminus\mathfrak F$, and for an open dense set of tables, $F$ has a compact hyperbolic set on which an iterate of $F$ is conjugate to the full two-sided shift on two symbols. If moreover $\partial\Omega$ is real analytic, every real analytic function on $\mathbb A$ which is invariant under $F$ is constant.
+\end{theorem}
+
+Theorem~\ref{t:billiard} answers, for the delay of a vortex dipole and for real analytic integrals, the question of \cite{DGK} and \cite[p.~6]{Open} for these ellipses and for generic tables. For ellipses this contrasts with the ordinary billiard and with the pensive billiard with constant slide $2Q$, which are integrable.
+
+\begin{figure}[t]\centering
+\includegraphics[width=.72\textwidth]{fig/orbit.pdf}
+\caption{Four flights of the vortex billiard in the ellipse with $b=1/2$, starting at $x=0.35$, $p=0.12$. The numbers mark the points where the flights reach the wall. The curves next to the wall show the slides, always in the positive direction; the other vortex runs along the complementary arc.}\label{f:orbit}
+\end{figure}
+
+\begin{figure}[t]\centering
+\includegraphics[width=.95\textwidth]{fig/portrait.pdf}
+\caption{Numerical orbits of $F$: sixteen random initial points, $260$ iterates each. Left, $b=0.5$, right, $b=0.95$. Near the disk many orbits follow curves close to $p=\mathrm{const}$; for $b=0.5$ large parts of the annulus are filled irregularly. The pictures play no role in the proofs.}\label{f:portrait}
+\end{figure}
+
+\subsection{Related work}
+The limiting motion of a dipole at a wall was found by Drivas, Glukhovskiy and Khesin \cite{DGK}, who introduced pensive billiards. F\'ejoz and Wang \cite{FW} derived the same limit map from the energy level, showed that every regular energy level of two vortices of opposite signs is a closed contact manifold and that almost every one carries a periodic orbit, and obtained invariant tori in several regimes. The convergence to the limit map is stated in \cite{FW} at leading order, and its order is left open; Proposition~\ref{p:limit} gives uniform convergence on compact parts of $\mathbb A$. The same passage along the wall, with two further vortices inside the domain, is used in \cite{ShC} to construct collisions with the boundary.
+
+Zannetti and Franzese \cite{ZF} proved nonintegrability of the restricted problem, in which one of the two vortices has strength zero, in closed domains by Melnikov's method. Chaotic motion of a vortex pair near a moving body was studied numerically by Luithardt, Kadtke and Pedrizzetti \cite{LKP}. For coin billiards, which are pensive billiards with another delay, existence and nonexistence of invariant curves were studied by Barbieri and Clarke \cite{BC}.
+
+For monotone twist maps, positive entropy in the absence of invariant circles is due to Angenent \cite{An}, and the variational construction of connecting orbits to Mather \cite{Ma}; see also \cite{Ba}. The map $F$ is in general not a twist map \cite{DGK}. It is a composition of two twist maps, and Section~\ref{s:action} uses an action in which both ends of every chord are variables.
+
+\subsection{Method}
+Section~\ref{s:action} writes the orbits of $F$ between two complementary arcs as critical points of an action, and studies the minimal chains which connect the two orientations of a maximal chord. Section~\ref{s:coding} shows that if these chains leave a gap in each direction, then $F$ has positive entropy. The gaps are produced in Section~\ref{s:ellipse} for ellipses, by a second variation along one explicit chord and an analytic continuation, and in Section~\ref{s:generic} for generic tables, by a local perturbation. Section~\ref{s:horseshoe} extracts a horseshoe and shows that it survives perturbations which are small in $C^0$. Section~\ref{s:dipole} proves the convergence of the return map of the two vortices to $F$, and Section~\ref{s:proofs} completes the proofs. The symbols are listed in the \hyperref[app:notation]{table at the end}.
+
+\section{The action and minimal connections}\label{s:action}
+
+\leavevmode\phantomsection\label{par:g}%
+Let $g(u)=2-\sqrt{4-u^2}$ for $\abs u\le\sqrt2$, and extend $g$ beyond $\pm\sqrt2$ by its quadratic Taylor polynomials at these points. Then $g$ is even, $C^2$, strictly convex and nonnegative, with $g'(u)=u/\sqrt{4-u^2}$ for $\abs u\le\sqrt2$ and $\abs{g'(u)}\ge1$ for $\abs u\ge\sqrt2$. For $\abs c<1$
+\begin{equation}\label{e:gD}
+g'(u)=c\iff u=D(c),\qquad g''(D(c))=\tfrac12(1+c^2)^{3/2}.
+\end{equation}
+
+\leavevmode\phantomsection\label{par:pair}%
+For $s\le t\le s+4$ consider
+\begin{equation}\label{e:pairs}
+\frac{\abs{r(s)-r(t)}}Q-g(s+2-t),
+\end{equation}
+which depends only on the unordered pair of boundary points, since $g$ is even. Let $\mathfrak m$ be its maximum. As $t=s+2$ gives a positive value and $t=s$ a negative one, $\mathfrak m>0$ and maximal pairs consist of distinct points. We say that the table satisfies \textbf{(U)} if the maximal pair is unique. For $\mathcal E_b$ it is the pair of the two ends of the long axis, because the length and $-g$ are both maximal there and only there.
+
+\leavevmode\phantomsection\label{par:arcs}%
+Assume (U), let the maximal pair be $r(x^-),r(x^+)$ with $x^-<x^+<x^-+4$, and put
+\[
+\mathcal X=[x^-,x^+],\qquad y^-=x^+-2,\quad y^+=x^-+2,\quad\mathcal Y=[y^-,y^+].
+\]
+The arcs $r(\mathcal X)$ and $r(\mathcal Y+2)$ are the two complementary arcs between the points of the pair. For $x,X\in\mathcal X$ and $y\in\mathcal Y$ define the costs
+\begin{equation}\label{e:costs}
+\mathsf A(x,y)=\mathfrak m-\frac{\abs{r(x)-r(y+2)}}Q,\qquad\mathsf B(y,X)=g(X-y).
+\end{equation}
+By (U) the function $\mathsf A(x,y)+\mathsf B(y,x)$ is nonnegative on $\mathcal X\times\mathcal Y$ and vanishes exactly at $(x^-,y^-)$ and $(x^+,y^+)$. At the two other corners the chord has length zero. See Figure~\ref{f:arcs}.
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=0.9,>=stealth]
+\draw[thick] (0,0) ellipse (4 and 2);
+\fill (-4,0) circle (2pt) (4,0) circle (2pt);
+\node[right] at (4.05,0) {$r(x^-)=r(y^++2)$};
+\node[left] at (-4.05,0) {$r(x^+)=r(y^-+2)$};
+\node at (0,2.35) {$r(\mathcal X)$};
+\node at (0,-2.35) {$r(\mathcal Y+2)$};
+\draw[->,thick] (2.828,1.414) -- (-0.2,-0.3);
+\draw[thick] (-0.2,-0.3) -- (-2.0,-1.732);
+\fill (2.828,1.414) circle (1.5pt) (-2.0,-1.732) circle (1.5pt) (1.2,1.908) circle (1.5pt);
+\node[above right] at (2.828,1.414) {$r(x_i)$};
+\node[below left] at (-1.9,-1.75) {$r(y_i+2)$};
+\node[above] at (1.3,1.93) {$r(x_{i+1})$};
+\draw[->] ({3.7*cos(245)},{1.75*sin(245)}) arc[start angle=245,end angle=425,x radius=3.7,y radius=1.75];
+\end{tikzpicture}
+\caption{The two arcs. A chain alternates between a chord from $r(x_i)$ to $r(y_i+2)$ and a slide from there to $r(x_{i+1})$. Chords which run from the arc $r(\mathcal X)$ to the complementary arc describe all orbits used here.}\label{f:arcs}
+\end{figure}
+
+\begin{lemma}\label{l:cross}
+Away from the two corners of chord length zero $\partial_x\partial_y\mathsf A<0$, and $\partial_y\partial_X\mathsf B<0$ everywhere. Hence for $u<u'$ and $w<w'$
+\begin{equation}\label{e:cross}
+\mathsf A(u,w)+\mathsf A(u',w')<\mathsf A(u,w')+\mathsf A(u',w),
+\end{equation}
+and the same for $\mathsf B$.
+\end{lemma}
+\begin{proof}
+Let $v$ be the unit vector from $r(x)$ to $r(y+2)$ and $\Lambda$ the length of the chord. Then
+\begin{equation}\label{e:first}
+\partial_x\mathsf A=v\cdot\mathbf t(x),\qquad\partial_y\mathsf A=-v\cdot\mathbf t(y+2),
+\end{equation}
+and $\partial_x\partial_y\mathsf A=(Q/\Lambda)\,(\mathbf t(x)\cdot Jv)(\mathbf t(y+2)\cdot Jv)$. By strict convexity the chord crosses the wall transversely and the two factors have opposite signs. The statement on $\mathsf B$ is $-g''<0$. Integration over the rectangle gives \eqref{e:cross}; at a corner where $\mathsf A$ is only continuous one uses a limit.
+\end{proof}
+
+\leavevmode\phantomsection\label{par:chain}%
+A \emph{chain} is a sequence $\omega=(\dots,x_i,y_i,x_{i+1},y_{i+1},\dots)$ with $x_i\in\mathcal X$ and $y_i\in\mathcal Y$. Its entries are its \emph{sites}. The formal action is $\sum_i\bigl(\mathsf A(x_i,y_i)+\mathsf B(y_i,x_{i+1})\bigr)$. Let $\omega^-$ and $\omega^+$ be the constant chains $(x^-,y^-)$ and $(x^+,y^+)$. We compare two sites of the same kind, or two chains, in the order of $\R$.
+
+\begin{lemma}\label{l:orbit}
+Let $\omega$ be a chain all of whose sites are in the interior of $\mathcal X$ or $\mathcal Y$, or a constant chain $\omega^\pm$, and suppose that the action is stationary at every site. Let $v_i$ be the unit vector from $r(x_i)$ to $r(y_i+2)$ and $p_i=v_i\cdot\mathbf t(x_i)$. Then $F(x_i,p_i)=(x_{i+1},p_{i+1})$ for all $i$.
+\end{lemma}
+\begin{proof}
+Put $c_i=v_i\cdot\mathbf t(y_i+2)$. By \eqref{e:first} stationarity at $y_i$ and at $x_{i+1}$ reads $c_i=-g'(x_{i+1}-y_i)=p_{i+1}$. As $\abs{c_i}<1$, \eqref{e:gD} gives $x_{i+1}=y_i-D(c_i)$, which equals $(y_i+2)+2-D(c_i)$ modulo $4$. This is \eqref{e:F}. The constant chains are stationary because \eqref{e:pairs} is stationary at the maximal pair.
+\end{proof}
+
+A chain is \emph{minimal} if no change of finitely many sites lowers its action.
+
+\begin{lemma}\label{l:end}
+If one site of a minimal chain is an end point of $\mathcal X$ or $\mathcal Y$, the chain is $\omega^-$ or $\omega^+$. The same holds for a chain which minimizes a periodic action. All other minimal chains are stationary, have interior sites and define orbits of $F$.
+\end{lemma}
+\begin{proof}
+Let $x_i=x^-$. The derivative of $\mathsf B(y_{i-1},x)+\mathsf A(x,y_i)$ in $x$ at $x^-$ is zero when $y_{i-1}=y_i=y^-$, by stationarity of $\omega^-$, and it decreases strictly when $y_{i-1}$ or $y_i$ increases, by Lemma~\ref{l:cross}. If $y_i=y^+$ the chord has length zero, the one-sided derivative of $\mathsf A$ is $-1$, and this is smaller than $\partial_x\mathsf A(x^-,y^-)>-1$. Since moving $x_i$ inwards does not lower the action, $y_{i-1}=y_i=y^-$. The same argument applies at the other end points and at the sites $y_i$, and one continues along the chain.
+\end{proof}
+
+\subsection{A nonnegative action}
+\leavevmode\phantomsection\label{par:d}%
+Put $\mathsf w(x)=\min_y(\mathsf A(x,y)+\mathsf B(y,x))$, $\mathsf v(y)=\min_x(\mathsf A(x,y)+\mathsf B(y,x))$ and $e(x,y)=\frac12(\mathsf w(x)+\mathsf v(y))$. These functions are continuous, $e\ge0$, and $e(x,y)=0$ only if both $x$ and $y$ are end points.
+
+\begin{lemma}\label{l:d}
+There is a Lipschitz function $\mathsf d$ on $\mathcal X$ such that
+\begin{equation}\label{e:R}
+\mathsf R(x,y,X)=\mathsf A(x,y)+\mathsf B(y,X)+\mathsf d(x)-\mathsf d(X)\ge e(x,y)\ge0 .
+\end{equation}
+Moreover $\mathsf R(x^\pm,y^\pm,x^\pm)=0$.
+\end{lemma}
+\begin{proof}
+For a cyclic chain $x_1,y_1,\dots,x_n,y_n,x_1$, sort the $x_i$ and the $y_i$ in increasing order. By \eqref{e:cross}, applied to transpositions, the sum of the $\mathsf A(x_i,y_i)$ does not increase when both lists are sorted, and the sum of the $\mathsf B(y_i,x_{i+1})$ is at least the sum of $\mathsf B$ over the sorted lists. So the cyclic action is at least $\sum(\mathsf A+\mathsf B)(x_{(i)},y_{(i)})\ge\sum_ie(x_i,y_i)$. Thus if a step from $x$ to $X$ through $y$ is given the length $\mathsf A(x,y)+\mathsf B(y,X)-e(x,y)$, no closed path has negative length. Let $\mathsf d(X)$ be the infimum of the lengths of paths of at least one step from $x^-$ to $X$. It is bounded above by one step, and below because a path followed by one step back to $x^-$ is closed. It is Lipschitz since $X$ enters only the last term $\mathsf B$. The inequality $\mathsf d(X)\le\mathsf d(x)+\mathsf A(x,y)+\mathsf B(y,X)-e(x,y)$ is \eqref{e:R}. The last statement is clear.
+\end{proof}
+
+The terms with $\mathsf d$ telescope. So minimality can be tested with $\sum\mathsf R(x_i,y_i,x_{i+1})$, a sum of nonnegative terms which is defined for every chain; we call it the \emph{cost}.
+
+\begin{lemma}\label{l:tails}
+A chain of finite cost converges to $\omega^-$ or to $\omega^+$ as $i\to\infty$, and likewise as $i\to-\infty$.
+\end{lemma}
+\begin{proof}
+Let translates of the chain, by $i_n\to\infty$, converge at every site. By continuity all terms $\mathsf R$ of the limit vanish. So the limit is minimal, and by $e=0$ all its sites are end points; by Lemma~\ref{l:end} it is constant. So for large $i$ the sites $x_i$, $y_i$, $x_{i+1}$ are all near the lower ends or all near the upper ends. Changes from one to the other at arbitrarily large $i$ would give a limit which is not constant.
+\end{proof}
+
+A chain of finite cost which tends to $\omega^-$ at $-\infty$ and to $\omega^+$ at $+\infty$ is an \emph{ascending connection}; in the opposite case it is descending. A connection is minimal if its cost is the least in its class.
+
+\begin{proposition}\label{p:connect}
+In each class minimal connections exist. They are minimal chains with interior sites. Two different minimal connections of the same class are strictly ordered at every site, in the same sense. In an ascending minimal connection the $x_i$ and the $y_i$ increase strictly, in a descending one they decrease strictly.
+\end{proposition}
+\begin{proof}
+Consider ascending connections. The infimum $\mathcal C^+$ of the cost is finite, since one can pass from $\omega^-$ to $\omega^+$ in one step. As $\mathsf R$ is continuous and vanishes on the constants, the ends of a connection can be replaced by constant ends at an arbitrarily small cost, so $\mathcal C^+$ is also the infimum over chains which are constant outside a finite set. In such a chain sort the lists $(x_i)$ and $(y_i)$. For a finite window which contains all nonconstant sites and which begins with $x^-$ and ends with $x^+$, the sorted order of $x_1,\dots,x_n$ and of $x_0,\dots,x_{n-1}$ are both parts of the sorted order of the whole list. By \eqref{e:cross} neither the sum of the $\mathsf A$ nor that of the $\mathsf B$ increases. So there is a minimizing sequence of chains with increasing lists, which we translate so that $x_{-1}\le\frac12(x^-+x^+)\le x_0$. A limit at every site has cost at most $\mathcal C^+$, and by Lemma~\ref{l:tails} and the monotone lists it tends to $\omega^-$ and $\omega^+$ at the two ends. It is a minimal connection. By Lemma~\ref{l:end} its sites are interior.
+
+Let $\omega,\omega'$ be two minimal connections. Their pointwise minimum and maximum are ascending connections. By \eqref{e:cross} the sum of the two costs does not increase, and it decreases strictly if the order changes strictly between two neighbouring sites; the terms $\mathsf d$ are only permuted. So the minimum and the maximum are minimal connections, hence stationary. If they agree at one site then, since the derivative of the action at this site is strictly decreasing in both neighbours, they agree at the neighbours, and so everywhere. Therefore $\omega\ne\omega'$ are strictly ordered at every site, and no change of order occurs. Applying this to $\omega$ and its translate by one index, whose ends determine the sense, gives strict monotonicity.
+\end{proof}
+
+In particular for each $x$ in the interior of $\mathcal X$ there is at most one minimal ascending connection with $x_0=x$. We say that the ascending connections \emph{leave a gap} if some interior point $x$ is not of the form $x_0$ for a minimal ascending connection; by translation it is then no site $x_i$ of one. The same definition is used for descending connections. A minimal connection is shown in Figure~\ref{f:connection}.
+
+\begin{figure}[t]\centering
+\includegraphics[width=.95\textwidth]{fig/connection.pdf}
+\caption{A numerically minimized ascending connection for $b=1/2$. Left, its sites, which increase from $0$ to $2$. Right, the corresponding chords, which turn from one orientation of the long axis to the other.}\label{f:connection}
+\end{figure}
+
+\section{A gap in both directions gives chaos}\label{s:coding}
+
+\begin{proposition}\label{p:coding}
+Let the table satisfy \textup{(U)}, and suppose that the ascending and the descending connections both leave a gap. Then there are $M\ge1$ and a compact set $\mathcal K_0\subset\mathbb A$ with $F^{4M}(\mathcal K_0)=\mathcal K_0$ such that the full two-sided shift on two symbols is a continuous factor of $F^{4M}|_{\mathcal K_0}$. In particular $F$ has a compact invariant set of topological entropy at least $\log2/(4M)$.
+\end{proposition}
+
+\begin{proof}
+\leavevmode\phantomsection\label{par:cuts}%
+Let $a$ and $a'$ be interior points of $\mathcal X$ which are not sites of minimal ascending and descending connections, respectively. To each symbol we assign $4M$ consecutive sites $x_i$, in four runs of length $M$, with the constraints
+\begin{center}
+\begin{tabular}{c|cccc}
+symbol & first run & second run & third run & fourth run\\ \hline
+$0$ & $x_i\le a$ & $x_i\le a$ & $x_i\le a'$ & $x_i\le a'$\\
+$1$ & $x_i\le a$ & $x_i\ge a$ & $x_i\ge a'$ & $x_i\le a'$
+\end{tabular}
+\end{center}
+The sites $y_i$ are free in $\mathcal Y$. See Figure~\ref{f:code}. For a finite word, repeated periodically, let $\omega$ minimize the periodic action under these constraints. The periodic action is the sum of the $\mathsf R$ over a period.
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=0.88]
+\draw (0,0) -- (16,0); \draw (0,2) -- (16,2);
+\foreach \x in {0,4,8,12,16} \draw (\x,-0.15) -- (\x,2.15);
+\foreach \x in {2,6,10,14} \draw[densely dotted] (\x,0) -- (\x,2);
+\node[left] at (0,0) {$x^-$}; \node[left] at (0,2) {$x^+$};
+\foreach \x in {0,8} {\draw[very thick] (\x,0.8) -- (\x+4,0.8);}
+\foreach \x in {4,12} {\draw[very thick] (\x,1.2) -- (\x+4,1.2);}
+\node[left] at (0,0.8) {$a$}; \node[right] at (16,1.2) {$a'$};
+\node at (4,2.5) {symbol $1$}; \node at (12,2.5) {symbol $0$};
+\foreach \x/\y in {0.4/0.03,1/0.05,1.5/0.25,2.5/1.7,3/1.95,3.6/1.97,4.4/1.97,5/1.95,5.5/1.75,6.5/0.25,7/0.05,7.6/0.03,8.4/0.02,9/0.02,9.6/0.02,10.4/0.02,11/0.02,11.6/0.02,12.4/0.02,13/0.02,13.6/0.02,14.4/0.02,15/0.02,15.6/0.02} \fill (\x,\y) circle (1.6pt);
+\end{tikzpicture}
+\caption{The sites $x_i$ of a coded chain, for the word $10$. The symbol $1$ prescribes one ascent across the cut $a$ and one descent across the cut $a'$ at prescribed times. The minimizer does not touch the cuts.}\label{f:code}
+\end{figure}
+
+\emph{The cuts are not touched.} We claim that there are $M$ and $\kappa>0$ such that, for all words and all minimizers, every $x_i$ has distance at least $\kappa$ from the cut in its constraint. Otherwise there are such minimizers with $M\to\infty$ and with sites whose distance to their cut tends to zero. Translate these sites to index $0$ and take a limit $\omega$ at every site. As the runs become infinitely long, the constraints of $\omega$ are constant on each side of at most one boundary between runs, and $\omega$ has least action with respect to finite changes which respect the constraints.
+
+Let $\bar\omega$ be a constant $\omega^\pm$ allowed by the constraints on both sides, if there is one. Otherwise the boundary is one where the symbol $1$ prescribes an ascent across $a$ or a descent across $a'$; then let $\bar\omega$ be a minimal connection of the corresponding class, translated so that it crosses the cut at this boundary. This is possible because its sites $x_i$ are strictly monotone and none of them is the cut. Replace the part of $\omega$ with indices from $-n$ to $n$ by that of $\bar\omega$. The cost of the two joints is bounded, so the partial costs of $\omega$ are bounded and $\omega$ has finite cost. By Lemma~\ref{l:tails} it tends to a constant at each end, necessarily to the one allowed by the constraint there, since a constraint $x_i\le a$ excludes $x^+$. Hence the cost of the joints tends to zero, and the cost of $\omega$ is at most that of $\bar\omega$. So $\omega$ is a constant or a minimal connection of the same class as $\bar\omega$. Then no $x_i$ equals its cut, which contradicts the choice of the index $0$.
+
+\emph{Orbits.} Fix this $M$. In the minimizers no constraint other than those of $\mathcal X$ and $\mathcal Y$ is active. The proof of Lemma~\ref{l:end} only moves a site inwards from an end point and applies. So every minimizer is constant or has interior sites, it is stationary, and it gives a periodic orbit $(x_i,p_i)$ of $F$ by Lemma~\ref{l:orbit}. The numbers $\abs{p_i}$ are bounded by a constant less than $1$ and the chord lengths are bounded below, for all words, after increasing $M$: otherwise a limit as above would be a constant or a minimal connection with a tangent chord or a chord of length zero, and these do not exist.
+
+\emph{The factor.} Let $\mathcal K_0$ be the closure of the set of all points $(x_i,p_i)$, where $i$ is the first index of a symbol. It is compact in $\mathbb A$ and invariant under $F^{4M}$ and its inverse. The site $M$ steps later is the first of the second run and lies below $a-\kappa$ or above $a+\kappa$ according to the symbol. The arc $r(\mathcal X)$ is embedded, so this reading is a continuous function on $\mathcal K_0$ with two values. Reading along the orbit of $F^{4M}$ gives a continuous map to the two-sided sequences which intertwines $F^{4M}$ and the shift. Its image is compact and contains all periodic sequences, so it is everything. The entropy of $F$ on $\bigcup_{i<4M}F^i(\mathcal K_0)$ is at least $\log2/(4M)$.
+\end{proof}
+
+\section{Ellipses}\label{s:ellipse}
+\leavevmode\phantomsection\label{par:ell}%
+For $\Omega=\mathcal E_b$ take $r(0)=(1,0)$. Then $r(x+2)=-r(x)$, $\mathfrak m=2/Q$, $x^-=y^-=0$, $x^+=y^+=2$, and
+\begin{equation}\label{e:ellcost}
+\mathsf A(x,y)=\frac{2-\abs{r(x)+r(y)}}Q\ge0,\qquad\mathsf B(y,X)=g(X-y)\ge0 .
+\end{equation}
+Here one may take $\mathsf d=0$, and the cost is the action itself: as $\abs{r(x)+r(y)}\le\abs{r(x)}+\abs{r(y)}$ and $g(0)=0$, one has $\mathsf A(x,y)\ge\frac12(\mathsf A(x,x)+\mathsf A(y,y))\ge e(x,y)$. The reflection in the short axis is $x\mapsto2-x$. It preserves both costs and exchanges $\omega^-$ and $\omega^+$, hence ascending and descending connections. So it is enough to find a gap for the ascending ones. We say that $b$ \emph{fills} if there is none, that is, if every $x\in(0,2)$ is $x_0$ for a minimal ascending connection.
+
+\begin{lemma}\label{l:fill}
+Suppose that $b$ fills. Let $\varphi_b(x)$ and $T_b(x)$ be the sites $y_0$ and $x_1$ of the minimal ascending connection with $x_0=x$, extended by $0$ and $2$ at the end points. Then $\varphi_b$ and $T_b$ are increasing homeomorphisms of $[0,2]$, and $T_b(x)>x$ on $(0,2)$. If $b_n\to b_*\in(0,1)$ and all $b_n$ fill, then $b_*$ fills and $\varphi_{b_n}\to\varphi_{b_*}$, $T_{b_n}\to T_{b_*}$ uniformly.
+\end{lemma}
+\begin{proof}
+Let $b_n\to b_*$ and $u_n\to x$, with minimal ascending connections $\omega_n$ of $\mathcal E_{b_n}$ such that $x_0=u_n$. Chains which are constant outside a finite set show that $\limsup\mathcal C^+(b_n)\le\mathcal C^+(b_*)$. A limit $\omega$ of the $\omega_n$ at every site has cost at most $\mathcal C^+(b_*)$ and monotone lists. If $x\in(0,2)$, Lemma~\ref{l:tails} shows that $\omega$ is an ascending connection, so it is the minimal one with $x_0=x$. If $x$ is an end point then $\omega$ is a minimal chain, hence constant by Lemma~\ref{l:end}. This gives the last statement, and for $b_n=b$ the continuity of $\varphi_b$ and $T_b$. They are strictly increasing by Proposition~\ref{p:connect}, and they fix the end points.
+\end{proof}
+
+\begin{proposition}\label{p:vertical}
+No $b\in(0,3/4]$ fills.
+\end{proposition}
+\begin{proof}
+Suppose that $b$ fills. By Lemma~\ref{l:fill} the function $x+\varphi_b(x)$ increases continuously from $0$ to $4$, so there is a minimal ascending connection with $x_0+y_0=2$. Let $r(x_0)=(\cos\theta,b\sin\theta)$ with $0<\theta<\pi$. Then $r(y_0+2)=-r(2-x_0)=(\cos\theta,-b\sin\theta)$, and the chord is vertical (Figure~\ref{f:vertical}). Write
+\[
+\mathsf s=\sin\theta,\quad\mathsf c=\cos\theta,\quad\lambda=\sqrt{\mathsf s^2+b^2\mathsf c^2},\quad q=b\cot\theta .
+\]
+At both ends the velocity $(0,-1)$ has tangential component $-b\mathsf c/\lambda$. By Lemma~\ref{l:orbit}, with $D$ as in \eqref{e:F},
+\[
+x_1=y_0+D(b\mathsf c/\lambda),\qquad y_{-1}=x_0-D(b\mathsf c/\lambda),\qquad D(b\mathsf c/\lambda)=\frac{2q}{\sqrt{1+2q^2}} .
+\]
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=0.95,>=stealth]
+\draw[thick] (0,0) ellipse (3.6 and 1.8);
+\draw[->,thick] (1.8,1.559) -- (1.8,0); \draw[thick] (1.8,0) -- (1.8,-1.559);
+\draw[dashed] (1.2,1.697) -- (2.4,-1.342);
+\fill (1.8,1.559) circle (1.6pt) (1.8,-1.559) circle (1.6pt) (1.2,1.697) circle (1.2pt) (2.4,-1.342) circle (1.2pt);
+\node[above right] at (1.8,1.5) {$r(x_0)$}; \node[below] at (1.75,-1.6) {$r(y_0+2)$};
+\draw[densely dotted] (0,-1.8) -- (0,1.8);
+\fill (3.6,0) circle (1.6pt); \node[right] at (3.6,0) {$r(0)$};
+\end{tikzpicture}
+\caption{The vertical chord of the proof of Proposition~\ref{p:vertical} and the variation which moves both of its ends by the same length along the wall. The new chord is longer.}\label{f:vertical}
+\end{figure}
+
+\emph{A bound for $q$.} If $\theta\ge\pi/2$ then $x_0\ge1$ and $x_1\le y_0=2-x_0\le x_0$, which contradicts $x_1>x_0$. So $\theta<\pi/2$. As $y_{-1}>0$, and as the speed $\lambda$ of the parametrization by $\theta$ increases on $[0,\pi/2]$,
+\[
+\frac{2q}{\sqrt{1+2q^2}}<x_0\le\frac{2\theta}\pi .
+\]
+Hence $q^2<\theta^2/(\pi^2-2\theta^2)\le1/6$ when $\theta\le\pi/\sqrt8$. For $\theta>\pi/\sqrt8>1.1$ we have $q\le\frac34\cot(1.1)<0.39$, and again $q^2<1/6$.
+
+\emph{The second variation.} Move $x_0$ and $y_0$ by the same amount $u$ and keep the other sites. At $u=0$ the vector $r(x_0+u)+r(y_0+u)$ is $(0,2b\mathsf s)$, with first derivative $(-2Q\mathsf s/\lambda,0)$ and second derivative $(0,-2Q^2b\mathsf s/\lambda^4)$, since the curvature of the ellipse is $b/\lambda^3$. The second derivative of its length is therefore
+\[
+\frac{2Q^2\mathsf s}{b\lambda^2}-\frac{2Q^2b\mathsf s}{\lambda^4}=\frac{2Q^2(1-b^2)\mathsf s^3}{b\lambda^4}.
+\]
+By \eqref{e:gD} the two slides contribute together $(1+b^2\mathsf c^2/\lambda^2)^{3/2}=\mathsf s^3(1+2q^2)^{3/2}/\lambda^3$. So the second derivative of the action is negative if
+\begin{equation}\label{e:neg}
+2Q(1-b^2)>b\lambda(1+2q^2)^{3/2} .
+\end{equation}
+Projecting the vector $(\sin t,b\cos t)$ on $(\sin t,\cos t)$ we get
+\[
+Q=\int_0^{\pi/2}\sqrt{\sin^2t+b^2\cos^2t}\,dt\ge\int_0^{\pi/2}(\sin^2t+b\cos^2t)\,dt=\frac{\pi(1+b)}4 .
+\]
+Hence $2Q(1-b^2)\ge\frac\pi2(1+b)^2(1-b)\ge\frac\pi2\cdot4b\cdot\frac14=\frac{\pi b}2$ for $b\le3/4$. On the other side $\lambda\le1$ and $(1+2q^2)^{3/2}<(4/3)^{3/2}<1.55<\pi/2$. So \eqref{e:neg} holds, and the connection is not minimal.
+\end{proof}
+
+\begin{proposition}\label{p:discrete}
+The set $\mathfrak F$ of all $b\in(0,1)$ which fill is closed and discrete in $(0,1)$, and it is contained in $(3/4,1)$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{l:fill} and Proposition~\ref{p:vertical} we only have to show that an accumulation point $b_*\in(0,1)$ of $\mathfrak F$ is an interior point of $\mathfrak F$. Then the set of accumulation points is open and closed in $(0,1)$ and it is not $(0,1)$, so it is empty. Let $b_n\to b_*$ with $b_n\in\mathfrak F$ different from $b_*$. By Lemma~\ref{l:fill}, $b_*$ fills. All functions below are real analytic in $b$, because $r$ is.
+
+\leavevmode\phantomsection\label{par:step}%
+\emph{The dynamics on pairs.} Consider the map $\Phi_b:(x_0,y_0)\mapsto(x_1,y_1)$ given by stationarity at $y_0$ and at $x_1$. By Lemma~\ref{l:cross} it is a local analytic diffeomorphism near the pairs which occur in connections, analytic also in $b$. At $(0,0)$ the two pure second derivatives of $\mathsf A$ are equal; we write $\mathsf a$ for their value and $-\mathsf k$ for that of the mixed derivative. Moreover $g''(0)=\frac12$. Here $\mathsf k=Q/2$ and $\mathsf a=Q(b^{-2}-\frac12)$, so $\mathsf a>\mathsf k>0$. The linear part of $\Phi_b$ is given by
+\[
+\tfrac12x_1=(\mathsf a+\tfrac12)y_0-\mathsf kx_0,\qquad\mathsf ky_1=(\mathsf a+\tfrac12)x_1-\tfrac12y_0 .
+\]
+It has determinant $1$ and trace $\bigl((\mathsf a+\frac12)^2-\mathsf k^2-\frac14\bigr)/(\mathsf k/2)>2$. So $(0,0)$ is a saddle with positive multipliers, and an eigenvector for the multiplier $\Lambda_0$ has slope $y_0/x_0=(\frac12\Lambda_0+\mathsf k)/(\mathsf a+\frac12)>0$. By reflection the same holds at $(2,2)$. The local stable and unstable curves depend analytically on $b$, and they are graphs over the $x$ axis.
+
+\emph{The graph for a filling parameter.} If $b$ fills, $\Phi_b$ maps the graph of $\varphi_b$ to itself and acts on it by $T_b$. The backward orbit of a point near $(0,0)$ on the graph stays near $(0,0)$, by monotonicity, so the graph coincides there with the local unstable curve. In the same way it coincides near $(2,2)$ with the local stable curve. Applying iterates of $\Phi_b$, we see that the graph is a regular analytic curve. For a tangent vector of it let $\dot x_i,\dot y_i$ be the derivatives of the sites. They are all nonnegative by the order of the connections. If one of them were zero, the differentiated stationarity equation at this site would give zero for both neighbours, and all would vanish. So all are positive, also at the end points by the slopes above. In particular $\varphi_b'>0$ and $T_b'>0$ on $[0,2]$.
+
+\emph{Continuation.} Choose neighbourhoods of $(0,0)$ and $(2,2)$ in which the points with complete backward, respectively forward, orbit in the neighbourhood lie on the local unstable, respectively stable, curve, uniformly for $b$ near $b_*$. By the uniform convergence in Lemma~\ref{l:fill} there are $0<\xi_0<\xi_1<2$, with $\xi_0$ small and $\xi_1$ close to $2$, such that for $b=b_*$ and $b=b_n$, $n$ large, the graph of $\varphi_b$ is the unstable curve over $[0,\xi_0]$ and the stable curve over $[\xi_1,2]$. Choose $j$ with $T_{b_*}^j(\xi_0)>\xi_1$. For $b$ near $b_*$ the image under $\Phi_b^j$ of the unstable curve over $[0,\xi_0]$ is, by $(T_{b_*}^j)'>0$, the graph of a function $\varphi_b^u$ over an interval which contains $[0,\xi_1']$ with some $\xi_1'>\xi_1$, analytic in $x$ and $b$. Let $\varphi_b^s$ on $[\xi_1,2]$ describe the stable curve. For each $x\in[\xi_1,\xi_1']$ the function $b\mapsto\varphi_b^u(x)-\varphi_b^s(x)$ is analytic on a fixed interval about $b_*$ and vanishes at $b_n$ for all large $n$. So it vanishes identically. The two functions define one function $\varphi_b$ on $[0,2]$ for all $b$ near $b_*$, analytic in $x$ and $b$. Define $T_b$ by $\Phi_b(x,\varphi_b(x))=(T_b(x),\cdot)$. For $b$ near $b_*$ we have $\varphi_b'>0$, $T_b'>0$, and both functions fix $0$ and $2$. The identity
+\[
+\Phi_b(x,\varphi_b(x))=\bigl(T_b(x),\varphi_b(T_b(x))\bigr)
+\]
+holds for $b=b_n$, hence for all $b$ near $b_*$, by analyticity in $b$ for each fixed $x$. Finally $T_b(x)>x$ on $(0,2)$: near the end points this follows from $T_b'(0)>1>T_b'(2)$, and elsewhere by continuity.
+
+\leavevmode\phantomsection\label{par:calib}%
+\emph{Minimality.} Fix such a $b$ and put $\psi=T_b\circ\varphi_b^{-1}$, so that $x_1=\psi(y_0)$ on the graph. Define $\mathsf U$ and $\mathsf V$ on $[0,2]$ by $\mathsf U(0)=\mathsf V(0)=0$ and
+\[
+\mathsf U'(x)=\partial_x\mathsf A(x,\varphi_b(x)),\qquad\mathsf V'(y)=\partial_y\mathsf B(y,\psi(y)).
+\]
+We claim that
+\begin{equation}\label{e:calib}
+\mathsf A(x,y)\ge\mathsf U(x)-\mathsf V(y),\qquad\mathsf B(y,X)\ge\mathsf V(y)-\mathsf U(X),
+\end{equation}
+with equality for $y=\varphi_b(x)$ and for $X=\psi(y)$. For fixed $y$ the derivative in $x$ of $\mathsf A(x,y)-\mathsf U(x)+\mathsf V(y)$ is $\partial_x\mathsf A(x,y)-\partial_x\mathsf A(x,\varphi_b(x))$, which by Lemma~\ref{l:cross} is negative for $\varphi_b(x)<y$ and positive for $\varphi_b(x)>y$. On the curve $y=\varphi_b(x)$ the expression is constant, because its derivative is $\varphi_b'\cdot\bigl(\partial_y\mathsf A(x,y)+\partial_y\mathsf B(y,\psi(y))\bigr)=0$ by stationarity at $y$, and it is zero at $x=0$. The second inequality is proved in the same way with stationarity at $x_1$. Summing \eqref{e:calib} along a chain we see that every ascending connection has cost at least $\mathsf U(0)-\mathsf U(2)$, with equality for the orbits on the graph of $\varphi_b$. So these are minimal connections and every $x\in(0,2)$ is one of their sites. Thus all $b$ near $b_*$ fill.
+\end{proof}
+
+\section{Generic tables}\label{s:generic}
+\leavevmode\phantomsection\label{par:space}%
+Let $\mathcal T$ be the set of tables, described by their support functions $\mathfrak h\in C^\infty(\R/2\pi\Z)$ with $\mathfrak h+\mathfrak h''>0$. This is an open subset of a Fr\'echet space, and so Baire's theorem holds in it. Convergence in $\mathcal T$ is $C^\infty$ convergence of $r$, when $r(0)$ is the point with a fixed normal direction.
+
+\begin{lemma}\label{l:bump}
+Let $\Omega\in\mathcal T$, let $K$ be a closed interval in $\R/4\Z$ with $z$ in its interior and of length less than $1/2$. For real $\epsilon$ near $0$ there are tables $\Omega_\epsilon\to\Omega$ with the same perimeter and with parametrizations $r_\epsilon$ of constant speed $Q$ such that $r_\epsilon=r$ outside $K$ and $r_\epsilon(z)=r(z)+\epsilon J\mathbf t(z)$.
+\end{lemma}
+\begin{proof}
+Move the wall along its normal by a smooth function supported in $K$, equal to $\epsilon$ at $z$, and by two further small multiples of nonnegative functions with disjoint supports in $K$, one on each side of $z$ and not containing $z$. The first variation of the length under a normal displacement is the integral of the curvature times the displacement, up to sign. Since the curvature is positive, the implicit function theorem gives multiples for which the two parts of $K$ on the two sides of $z$ keep their lengths (Figure~\ref{f:bump}).
+\end{proof}
+
+\begin{figure}[t]\centering
+\begin{tikzpicture}[scale=1]
+\draw[thick] (-5,-0.62) .. controls (-2.5,0.25) and (2.5,0.25) .. (5,-0.62);
+\draw[thick,dashed] (-3.2,-0.10) .. controls (-2.6,0.32) and (-2.2,0.34) .. (-1.4,0.03) .. controls (-0.8,-0.02) and (-0.6,-0.5) .. (0,-0.5) .. controls (0.6,-0.5) and (0.8,-0.02) .. (1.4,0.03) .. controls (2.2,0.34) and (2.6,0.32) .. (3.2,-0.10);
+\fill (0,0.035) circle (1.6pt) (0,-0.5) circle (1.6pt);
+\node[above] at (0,0.05) {$r(z)$}; \node[below] at (0,-0.52) {$r_\epsilon(z)$};
+\draw (-3.2,-0.95) -- (3.2,-0.95); \draw (-3.2,-1.05) -- (-3.2,-0.85) (3.2,-1.05) -- (3.2,-0.85);
+\node[below] at (0,-1.0) {$K$};
+\end{tikzpicture}
+\caption{The perturbation of Lemma~\ref{l:bump} for $\epsilon>0$, exaggerated. The point $r(z)$ moves inwards, and two corrections restore the lengths of the arcs on its two sides, so that all points outside $K$ keep their labels.}\label{f:bump}
+\end{figure}
+
+\begin{lemma}\label{l:unique}
+The tables which satisfy \textup{(U)} are dense in $\mathcal T$.
+\end{lemma}
+\begin{proof}
+Let $\mathcal U_n$ be the set of tables for which any two maximal pairs of \eqref{e:pairs} have distance less than $1/n$ as unordered pairs. It is open, since limits of maximal pairs are maximal. We show that it is dense; then $\bigcap_n\mathcal U_n$ is dense and consists of tables with (U). Let $\{r(s_0),r(t_0)\}$ be a maximal pair of $\Omega$. Apply Lemma~\ref{l:bump} with $z=s_0$, with a short interval $K$ which does not contain $t_0$, and with small $\epsilon<0$. The chord from $r(s_0)$ to $r(t_0)$ becomes longer, as it is transverse to the wall, and nothing else changes in \eqref{e:pairs} for this pair. Pairs without a point in $K$ keep their values. So every maximal pair of the new table has a point in $K$. Let $\{r(s_1),r(t_1)\}$ be one of them, $s_1\in K$. At a maximal pair $\abs{s_1+2-t_1}<\sqrt2$, so $t_1$ is not near $K$. Repeat the construction at $t_1$ with a short interval $K'$ and a much smaller $\epsilon$. Then every maximal pair has a point in $K'$, and by the openness argument the other one is near $K$. For short $K$ and $K'$ the table is in $\mathcal U_n$.
+\end{proof}
+
+\begin{proposition}\label{p:gaps}
+The tables which satisfy \textup{(U)} and for which the ascending and the descending connections both leave a gap are dense in $\mathcal T$.
+\end{proposition}
+\begin{proof}
+Let $\Omega$ satisfy (U). Choose one minimal connection of each class, $\omega^\uparrow$ and $\omega^\downarrow$. They have countably many sites, so there is an interior point $z$ of $\mathcal X$ which is not among the $x$ sites of either. For each class there is at most one minimal connection with $x_0=z$. The $x$ sites of these at most four chains accumulate only at the end points of $\mathcal X$. So we can choose a closed interval $K$ in the interior of $\mathcal X$, with $z$ in its interior, which contains no $x$ site of $\omega^\uparrow$ and $\omega^\downarrow$ and no $x$ site other than $x_0=z$ of the other two. Let $\Omega_\epsilon$, $\epsilon>0$, be given by Lemma~\ref{l:bump}.
+
+For small $\epsilon$ the maximal pair and $\mathfrak m$ do not change, because pairs with a point in $K$ stay below $\mathfrak m$. So $\mathcal X$, $\mathcal Y$ and $\mathsf B$ are the same, and $\mathsf A_\epsilon(x,y)=\mathsf A(x,y)$ for $x\notin K$, because $y+2$ is never in $K$ for $y\in\mathcal Y$. Moreover $\mathsf A_\epsilon-\mathsf A=O(\epsilon)$ and
+\begin{equation}\label{e:dA}
+\mathsf A_\epsilon(z,y)>\mathsf A(z,y)\qquad(y\in\mathcal Y),
+\end{equation}
+since the inward normal at $r(z)$ has a component along the chords from $r(z)$ to the complementary arc which is bounded below.
+
+We show that for small $\epsilon$ no minimal connection of $\Omega_\epsilon$ has $x_0=z$. Suppose that there are minimal ascending connections $\omega_\epsilon$ of $\Omega_\epsilon$ with $x_0=z$ for a sequence $\epsilon\to0$. For ascending connections put
+\[
+\mathsf S=\text{cost}+\mathsf d(x^+)-\mathsf d(x^-),
+\]
+which is the limit of the sums of $\mathsf A+\mathsf B$ over finite windows and does not depend on the choice of $\mathsf d$. The cost of $\omega_\epsilon$ is bounded, by comparison with one step from $\omega^-$ to $\omega^+$, and each site in $K$ contributes at least $\frac12\min_K\mathsf w_\epsilon$, which is bounded below. So the number of sites of $\omega_\epsilon$ in $K$ is bounded, and $\mathsf S_\epsilon(\omega_\epsilon)-\mathsf S(\omega_\epsilon)=O(\epsilon)$. As $\omega^\uparrow$ has no $x$ site in $K$, $\mathsf S_\epsilon(\omega_\epsilon)\le\mathsf S_\epsilon(\omega^\uparrow)=\mathsf S(\omega^\uparrow)$. Hence a limit $\omega$ of the $\omega_\epsilon$ at every site has $\mathsf S(\omega)\le\mathsf S(\omega^\uparrow)$ and monotone lists, with $x_0=z$; by Lemma~\ref{l:tails} it is a minimal ascending connection of $\Omega$ with $x_0=z$. If there is none we have a contradiction. If there is one, its sites $x_{-1}$ and $x_1$ are outside $K$ on the two sides. Then the same is true for $\omega_\epsilon$ when $\epsilon$ is small, and by monotonicity $x_0=z$ is its only $x$ site in $K$. By \eqref{e:dA}
+\[
+\mathsf S_\epsilon(\omega_\epsilon)=\mathsf S(\omega_\epsilon)+\mathsf A_\epsilon(z,y_0)-\mathsf A(z,y_0)>\mathsf S(\omega_\epsilon)\ge\mathsf S(\omega^\uparrow)=\mathsf S_\epsilon(\omega^\uparrow),
+\]
+and $\omega_\epsilon$ is not minimal. The descending case is the same. So $z$ is in a gap for both classes. The statement follows with Lemma~\ref{l:unique}.
+\end{proof}
+
+\section{Horseshoes and perturbations small in \texorpdfstring{$C^0$}{C0}}\label{s:horseshoe}
+
+\begin{proposition}\label{p:horseshoe}
+If $F$ has a compact invariant set of positive topological entropy in $\mathbb A$, then there are $m\ge1$ and a compact hyperbolic set $\Lambda\subset\mathbb A$ of $F^m$ such that $F^m|_\Lambda$ is conjugate to the full two-sided shift on two symbols. The tables for which this holds form an open set.
+\end{proposition}
+\begin{proof}
+By the variational principle there is an ergodic invariant measure $\mu$ with compact support in $\mathbb A$ and positive entropy. By Ruelle's inequality \cite{Ru} for $F$ and $F^{-1}$ it has one positive and one negative Lyapunov exponent. Katok's theorem \cite{Ka}, \cite[Supplement]{KH} gives a hyperbolic horseshoe in any neighbourhood of the support of $\mu$, that is, a set as stated, with $\bigcup_iF^i(\Lambda)$ in this neighbourhood.
+
+The theorem is formulated for diffeomorphisms of compact surfaces. We may modify $F$ outside a compact subannulus. Indeed $F$ is isotopic to the identity through diffeomorphisms of $\mathbb A$: deform $\Omega$ to a disk linearly in the support function, and note that for a disk $F$ is $(x,p)\mapsto(x+\tau(p),p)$ with a smooth function $\tau$. Cutting off the vector field of this isotopy outside a large compact subannulus, we get a diffeomorphism of $\mathbb A$ which is $F$ near a given compact set and the identity near the ends. It extends to a sphere.
+
+Hyperbolic sets persist under perturbations which are small in $C^1$ near them, and on compact subsets of $\mathbb A$ the map $F$ depends continuously in $C^1$ on the table. So the condition is open.
+\end{proof}
+
+\begin{lemma}\label{l:transfer}
+Let $m$ and $\Lambda$ be as in Proposition~\ref{p:horseshoe}, and let $\mathcal N\subset\mathbb A$ be a neighbourhood of the compact set $\bigcup_{i\le m}F^i(\Lambda)$. There is $\zeta>0$ such that for every continuous injective map $F_1:\mathcal N\to\mathbb A$ with $\abs{F_1-F}<\zeta$ on $\mathcal N$ there is a compact set $\Lambda_1$ with $F_1^m(\Lambda_1)=\Lambda_1$, whose first $m$ images lie in $\mathcal N$, and such that the full two-sided shift on two symbols is a continuous factor of $F_1^m|_{\Lambda_1}$.
+\end{lemma}
+\begin{proof}
+Put $f=F^m$ and $f_1=F_1^m$. On a small neighbourhood of $\Lambda$ the map $f_1$ is defined and uniformly close to $f$ when $\zeta$ is small. Let $\Lambda=\Lambda^0\cup\Lambda^1$ be the partition by the symbol with index $0$. For a periodic orbit $z_{i+1}=f(z_i)$ in $\Lambda$ of period $n$ let $A_i=Df(z_i)$, and consider $(Lu)_i=u_{i+1}-A_iu_i$ on the $n$-periodic sequences of vectors with the maximum norm. By hyperbolicity $L$ is invertible: the stable components of the solution of $Lu=w$ are sums over the past and the unstable ones sums over the future, both with geometric decay. So $\abs{L^{-1}}\le C_0$ with $C_0$ independent of the orbit and of $n$. Choose $\varrho>0$ such that the closed $\varrho$-neighbourhoods of $\Lambda^0$ and $\Lambda^1$ are disjoint and
+\[
+\abs{f(z+u)-f(z)-Df(z)u}\le\frac\varrho{2C_0}\qquad(z\in\Lambda,\ \abs u\le\varrho).
+\]
+If $\abs{f_1-f}\le\varrho/(2C_0)$ on the $\varrho$-neighbourhood of $\Lambda$, the map
+\[
+u\mapsto L^{-1}\bigl(f_1(z_i+u_i)-f(z_i)-A_iu_i\bigr)_i
+\]
+sends the product of $n$ closed disks of radius $\varrho$ continuously into itself. By Brouwer's theorem it has a fixed point, for which $z_i+u_i$ is a periodic orbit of $f_1$ at distance at most $\varrho$ from $(z_i)$. Let $\Lambda_1$ be the closure of the union of these orbits for all periodic orbits in $\Lambda$. It is compact and $f_1(\Lambda_1)=\Lambda_1$. Reading in which of the two $\varrho$-neighbourhoods the points of an orbit of $f_1$ lie gives a continuous map to the sequences which intertwines $f_1$ and the shift. Its image contains all periodic sequences.
+\end{proof}
+
+\section{The return map of the dipole}\label{s:dipole}
+
+\leavevmode\phantomsection\label{par:h}%
+Put $h=e^B/2$, half of the conformal radius. We write $\kappa$ for the curvature of $\partial\Omega$ and $\mathbf t$ for its unit tangent.
+
+\begin{lemma}\label{l:height}
+The function $h$ is positive in $\Omega$, smooth up to $\partial\Omega$ and zero there. On $\partial\Omega$ its gradient is the inward unit normal $J\mathbf t$ and its Hessian is $-\kappa\,\mathrm{Id}$. The function $B$ is strictly concave. Hence on every chord $h$ first increases strictly, up to one point, and then decreases strictly.
+\end{lemma}
+\begin{proof}
+Let $f$ map the unit disk conformally onto $\Omega$. It is smooth with $f'\ne0$ up to the boundary, and $h(f(\zeta))=(1-\abs\zeta^2)\abs{f'(\zeta)}/2$. This gives the smoothness, $h=0$ and $\nabla h=J\mathbf t$ on $\partial\Omega$. Differentiating $h=0$ twice and $\abs{\nabla h}^2=1$ once along the boundary we get $D^2h[\mathbf t,\mathbf t]=-\kappa$ and $D^2h[J\mathbf t,\mathbf t]=0$. Liouville's equation $\Delta B=-4e^{-2B}$ becomes $\Delta h=(\abs{\nabla h}^2-1)/h$. Comparing normal derivatives of numerator and denominator at the boundary gives $\Delta h=2D^2h[J\mathbf t,J\mathbf t]$, so $D^2h[J\mathbf t,J\mathbf t]=D^2h[\mathbf t,\mathbf t]=-\kappa$. The concavity is due to Caffarelli and Friedman \cite{CF}; a short proof with the coefficients of $f$ is in \cite{ShC}. The last statement follows since $B\to-\infty$ at the wall.
+\end{proof}
+
+\leavevmode\phantomsection\label{par:sect}%
+\emph{The section.} Fix $\rho\in(0,1)$, and let $\mathbb A_\rho=\R/4\Z\times[-\rho,\rho]$. Let $\eta>0$ be so small that $h$ exceeds $2\eta$ somewhere on each chord which belongs to a point of $\mathbb A_\rho\cup F(\mathbb A_\rho)$. For such a point $(x,p)$, with the flight from $r(x)$ in the direction $v$, let $w_\eta(x,p)$ be the first point of the flight with $h=\eta$; there $h$ increases, at a rate bounded below. For small $\sigma$ there is exactly one state
+\[
+\iota_\sigma(x,p)=(P,W)\in\mathcal M,\quad W=w_\eta(x,p),\quad P-W=-RJv\ \text{ with small }R>0,\quad H=\log\sigma .
+\]
+Indeed for $W$ in a compact set $H=\log R+O(R^2)$ and $\partial_RH=1/R+O(R)$, by the symmetry and the smoothness of $\gamma$; so $R=\sigma(1+O(\sigma^2))$. Going back from $W$ in the direction $-v$ we recover $(x,p)$, so $\iota_\sigma$ is an embedding. By \eqref{e:system} its image is transverse to the flow, since $\dot W=Jr/R^2+O(1)=v/R+O(1)$ for $r=P-W$.
+
+\begin{proposition}\label{p:limit}
+There are $\sigma_1>0$ and $T_0<\infty$, depending on $\Omega$, $\rho$ and $\eta$, such that for $0<\sigma<\sigma_1$ and $\mathsf z\in\mathbb A_\rho$ the solution which starts at $\iota_\sigma(\mathsf z)$ has a first later time, at most $T_0\sigma$, at which $h(W)=\eta$ and $h(W)$ increases. Its state at this time is $\iota_\sigma(F_\sigma(\mathsf z))$, where $F_\sigma:\mathbb A_\rho\to\mathbb A$ is continuous and injective, and
+\[
+\sup_{\mathbb A_\rho}\abs{F_\sigma-F}\to0\qquad(\sigma\to0).
+\]
+\end{proposition}
+
+\begin{proof}
+\leavevmode\phantomsection\label{par:Q}%
+\emph{The equations.} Write $r=P-W$, $R=\abs r$, $h_P=h(P)$, $h_W=h(W)$. For $P=f(\zeta_1)$, $W=f(\zeta_2)$ put $\mathcal Q=\abs{\zeta_1-\zeta_2}\abs{f'(\zeta_1)f'(\zeta_2)}^{1/2}$. From $\abs{1-\zeta_1\overline{\zeta_2}}^2=\abs{\zeta_1-\zeta_2}^2+(1-\abs{\zeta_1}^2)(1-\abs{\zeta_2}^2)$ we get $G(P,W)=\frac12\log(1+4h_Ph_W/\mathcal Q^2)$, and since $\frac12(B(P)+B(W))=\frac12\log(4h_Ph_W)$, the energy relation $H=\log\sigma$ is exactly
+\begin{equation}\label{e:energy}
+\frac1{\sigma^2}=\frac1{\mathcal Q^2}+\frac1{4h_Ph_W} .
+\end{equation}
+Put $\varpi=\sigma^2/\mathcal Q^2\in(0,1)$, so that $1-\varpi=\sigma^2/(4h_Ph_W)$. The function $\log(\mathcal Q/R)$ is smooth and symmetric up to the boundary and vanishes on the diagonal, so it is $O(R^2)$ with gradient $O(R)$. Differentiating \eqref{e:energy},
+\begin{equation}\label{e:PW}
+\begin{aligned}
+\dot P&=\varpi\frac{Jr}{R^2}+(1-\varpi)\frac{J\nabla h(P)}{2h_P}+O(\varpi R),\\
+\dot W&=\varpi\frac{Jr}{R^2}-(1-\varpi)\frac{J\nabla h(W)}{2h_W}+O(\varpi R).
+\end{aligned}
+\end{equation}
+By \eqref{e:energy}, $\mathcal Q\ge\sigma$ and $4h_Ph_W\ge\sigma^2$; as $R$ and $\mathcal Q$ are comparable, $\varpi R=O(\sigma)$. For fixed $\sigma$ these bounds exclude collisions, and the solution exists for all times.
+
+We use the time $\tau=t/\sigma$. It is enough to prove the convergence for $\mathsf z=\mathsf z_\sigma\to\mathsf z_0\in\mathbb A_\rho$; by compactness this gives uniformity. Let the flight of $\mathsf z_0$ have direction $v$, meet the wall at $r(s)$ with $c=v\cdot\mathbf t(s)$, and let $r(s')$ and $v'$ belong to $F(\mathsf z_0)$. Below $h_0\in(0,\eta/2)$ is a small number, $\{h_W\le h_0\}$ is the \emph{collar}, and $C$ denotes constants which do not depend on $h_0$, $\sigma$, nor on the number $M$ introduced in Step 2.
+
+\emph{Step 1: outside the collar.} While $h_W\ge h_0$ and $R$ is small, $h_P\ge h_0/2$, so $1-\varpi=O_{h_0}(\sigma^2)$ and $R=\sigma(1+o(1))$; by continuity $R$ stays small as long as $h_W\ge h_0$. In $\dot r$ the common term cancels and $\dot r=O_{h_0}(\sigma)$. So over bounded $\tau$-intervals the direction of $r$ changes by $o(1)$, and $dW/d\tau=Jr/R+o(1)$. Thus $W$ moves along the chord with unit speed until it reaches the collar near $r(s)$, after a bounded time. There $(h_P-h_W)/\sigma=\nabla h(W)\cdot r/\sigma+O(\sigma)$, and as $\nabla h=J\mathbf t+O(h_0)$ and $Jr/R=v+o(1)$,
+\begin{equation}\label{e:gap}
+(h_W-h_P)/\sigma=c+O(h_0)+o(1).
+\end{equation}
+
+\emph{Step 2: the difference of the heights in the collar.} By \eqref{e:PW} and $\nabla h\cdot J\nabla h=0$,
+\[
+\frac d{dt}(h_W-h_P)=\varpi\,\frac{(\nabla h(W)-\nabla h(P))\cdot Jr}{R^2}+O(\varpi R).
+\]
+If $R$ is small, integrate $D^2h$ along the segment from $P$ to $W$. By Lemma~\ref{l:height} it is a multiple of the identity up to $O(h_P+h_W+R)$, and $r\cdot Jr=0$; so the first term is $\varpi\,O(h_P+h_W+R)$. If $R$ is not small, then $\varpi=O(\sigma^2)$. Hence
+\begin{equation}\label{e:gapdot}
+\Bigl|\frac d{dt}(h_W-h_P)\Bigr|\le C(h_P+h_W+\sigma).
+\end{equation}
+Let $c_0=(1+\abs c)/2<1$. As long as $\abs{h_W-h_P}\le\sigma$ and $\tau$ has increased by at most $M$ in the collar, $(h_W-h_P)/\sigma$ changes by at most $CM(h_0+\sigma)$. So for small $h_0$ and $\sigma$ (depending on $M$) we have $\abs{h_W-h_P}\le c_0\sigma$ up to the time $M$, and \eqref{e:gap} holds there with $O(Mh_0)$ in place of $O(h_0)$.
+
+\leavevmode\phantomsection\label{par:legs}%
+\emph{Step 3: the two legs.} Let $K_0$ be a large constant depending on $c_0$, and let $K_0\sigma\le h_W\le h_0$. Then $1-\varpi=O(K_0^{-2})$ and $R=\sigma(1+O(K_0^{-2})+o(1))$. As $\nabla h(W)\cdot r=h_P-h_W+O(R^2)$, the normal component of $r/R$ is at most $c_0(1+O(K_0^{-2}+h_0)+o(1))$, which is bounded by a constant less than $1$. So $\abs{\nabla h(W)\cdot Jr}/R\ge c_1>0$, and by \eqref{e:PW} $\abs{dh_W/d\tau}\ge c_1/2$, with a constant sign. Such a leg takes a time $O(h_0)$, and $W$ moves by $O(h_0)$.
+
+\leavevmode\phantomsection\label{par:layer}%
+\emph{Step 4: the layer.} Let $h_W\le K_0\sigma$. Then $h_P\le(K_0+1)\sigma$, and $4h_Ph_W\ge\sigma^2$ shows that both heights are at least $\sigma/C_1$ and that $1-\varpi\ge1/C_1$, where $C_1$ depends on $K_0$. Let $\ell_P$ and $\ell_W$ be the lengths along the wall, in the positive direction, of the boundary points nearest to $P$ and $W$, followed continuously, and $\Delta=\ell_W-\ell_P$. Since $J\nabla h=-\mathbf t+O(h)$, \eqref{e:PW} gives
+\begin{equation}\label{e:layer}
+\frac{d\ell_W}{dt}=\frac{1-\varpi}{2h_W}+O\Bigl(1+\frac\varpi R\Bigr),\qquad
+\frac{d\Delta}{dt}=(1-\varpi)\Bigl(\frac1{2h_W}+\frac1{2h_P}\Bigr)+O(1),
+\end{equation}
+where in the second formula the term $\varpi Jr/R^2$ is multiplied by the difference of the gradients of $\ell$ at $W$ and $P$, which is $O(R)$, and gives $O(1)$. On entry $h_W$ decreases, that is, $\nabla h(W)\cdot Jr<0$, or $\mathbf t\cdot r<0$ up to a small error; so $\Delta$ is positive and of order $\sigma$. By \eqref{e:layer} $\Delta$ increases at a rate in $\tau$ between two positive constants depending on $K_0$. It cannot reach $4Q$: there $P$ and $W$ would be on the same normal, and $R=\abs{h_W-h_P}(1+O(\sigma))\le c_0\sigma(1+o(1))$, while $R\ge\sigma(1-o(1))$ by \eqref{e:energy}. So $W$ leaves the layer after a bounded time, with $h_W$ increasing, and then $\mathbf t\cdot r>0$ and $\Delta=4Q-O(\sigma)$. The second leg follows, and then Step 1. Choose first $K_0$, then $M$ larger than the total time of the two legs and the layer, then $h_0$ and then $\sigma$ small. This closes the argument of Step 2.
+
+\leavevmode\phantomsection\label{par:limit}%
+\emph{Step 5: the limit.} Where $\delta_1\le\Delta\le4Q-\delta_1$, the distance $R$ is bounded below, $\varpi=O(\sigma^2)$ and $4h_Ph_W/\sigma^2\to1$. Since the difference of the heights is $c\sigma$ up to $\sigma(O(Mh_0)+o(1))$ and the solution does not depend on $h_0$, we get
+\[
+\frac{h_W}\sigma\to\frac{\sqrt{1+c^2}+c}2,\quad\frac{h_P}\sigma\to\frac{\sqrt{1+c^2}-c}2,\quad
+\frac{d\Delta}{d\tau}\to2\sqrt{1+c^2},\quad\frac{d\ell_W}{d\tau}\to\sqrt{1+c^2}-c .
+\]
+The rates are bounded in the whole layer (Figure~\ref{f:layer} shows the two heights), so the two ends contribute $O(\delta_1)$. In the layer $\ell_W$ therefore increases by a quantity which tends to
+\[
+4Q\cdot\frac{\sqrt{1+c^2}-c}{2\sqrt{1+c^2}}=Q\Bigl(2-\frac{2c}{\sqrt{1+c^2}}\Bigr)=Q(2-D(c)).
+\]
+So $W$ leaves the collar at a point which is within $O(h_0)+o(1)$ of $r(s')$. There $\nabla h(W)\cdot r/R=-c+O(Mh_0)+o(1)$ and $\nabla h(W)\cdot Jr>0$, hence
+\[
+Jr/R=c\,\mathbf t(s')+\sqrt{1-c^2}\,J\mathbf t(s')+O(Mh_0)+o(1)=v'+O(Mh_0)+o(1).
+\]
+By Step 1, $W$ then moves on a straight line in this direction and crosses $h=\eta$ near $w_\eta(F(\mathsf z_0))$. As $h_0$ can be taken arbitrarily small, the state at the crossing tends to that of $F(\mathsf z_0)$. The crossing is transverse. Between the start and the collar $h_W$ increases and then decreases, and in the collar $h_W<\eta$; so this is the first crossing with increasing $h_W$. The times are bounded by $T_0\sigma$. Continuity of $F_\sigma$ follows from transversality, and injectivity from uniqueness of solutions.
+\end{proof}
+
+\begin{figure}[t]\centering
+\includegraphics[width=.8\textwidth]{fig/layer.pdf}
+\caption{The heights in the layer according to \eqref{e:energy}, for a straight wall and $c=0.4$, against the position along the wall. The dipole comes from above and splits. The vortex $W$ (solid) moves to the right at the larger height and $P$ (dashed) to the left. The dotted lines are the limits $(\sqrt{1+c^2}\pm c)/2$.}\label{f:layer}
+\end{figure}
+
+\begin{figure}[t]\centering
+\includegraphics[width=.9\textwidth]{fig/dipole.pdf}
+\caption{Two vortices in the image of the unit disk under $\zeta+0.15\,\zeta^2$, computed from \eqref{e:system} from the same initial position and direction with $\sigma=0.1$ and $\sigma=0.02$. The path of $W$ is solid, that of $P$ dashed. For the smaller $\sigma$ the paths between the wall episodes are close to straight chords. After the second visit to the wall the distance of $W$ from the ray predicted by the billiard is $0.131$, $0.075$ and $0.028$ for $\sigma=0.1$, $0.05$ and $0.02$.}\label{f:dipole}
+\end{figure}
+
+\section{Proofs of the theorems}\label{s:proofs}
+
+\begin{lemma}\label{l:graph}
+Let $S$ be a real analytic surface, $\mathcal V\subset S$ an open set, $f:\mathcal V\to S$ continuous and injective, and $I$ a real analytic function on $S$ with $I\circ f=I$ on $\mathcal V$. Let $\mathcal K\subset\mathcal V$ be compact with $f(\mathcal K)=\mathcal K$, let $I$ be constant on $\mathcal K$, and let the full two-sided shift on two symbols be a continuous factor of $f|_{\mathcal K}$. Then $I$ is constant on a nonempty open subset of $S$.
+\end{lemma}
+\begin{proof}
+Let $I=c$ on $\mathcal K$ and suppose that $I$ is not constant on any open set. Then $\mathcal Z=\{I=c\}$ is locally a finite graph: near each of its points it is that point or a finite union of analytic arcs which end there \cite{KP}. Let $\mathcal K^0,\mathcal K^1$ be the closed parts of $\mathcal K$ on which the symbol with index $0$ is $0$ or $1$. We can cover $\mathcal K$ by a finite set $V\subset\mathcal Z\cap\mathcal V$ and finitely many disjoint open arcs $e_1,\dots,e_k$ of $\mathcal Z$, contained in $\mathcal V$, with end points in $V$, open in $\mathcal Z$, and so short that none of them meets both $\mathcal K^0$ and $\mathcal K^1$.
+
+Let $n\ge1$ and let $E_n$ be the set of points in $e_1\cup\dots\cup e_k$ whose images under $f,\dots,f^{n-1}$ are defined and also lie in this union. As $f(\mathcal Z\cap\mathcal V)\subset\mathcal Z$ and the arcs are open in $\mathcal Z$, the set $E_n$ is open in $\mathcal Z$. A boundary point of $E_n$ inside an arc $e_i$ has a first image outside the union; this image is a limit of points of one arc, so it belongs to $V$. By injectivity there are at most $n\abs V$ such points. So $E_n$ has at most $k+n\abs V$ components. On a component the arcs visited by $f^j$, $j<n$, are the same for all points, by connectedness. So the points of $\mathcal K$ in one component have the same $n$ symbols. At most $n\abs V$ points of $\mathcal K$ are not in $E_n$, since one of their first $n$ images is in $V$. Thus at most $k+2n\abs V$ words of length $n$ occur, which contradicts $2^n$ for large $n$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{t:billiard}]
+The table $\mathcal E_b$ satisfies (U). For $b\in(0,1)\setminus\mathfrak F$, with $\mathfrak F$ as in Proposition~\ref{p:discrete}, the ascending connections leave a gap, and by reflection the descending ones do. So Propositions~\ref{p:coding} and \ref{p:horseshoe} apply. By Propositions~\ref{p:gaps}, \ref{p:coding} and \ref{p:horseshoe} the tables for which $F$ has a horseshoe form an open dense set.
+
+Let $\partial\Omega$ be real analytic. Then $F$ is real analytic. Let $I$ be an invariant real analytic function on $\mathbb A$. Choose a point of $\Lambda$ whose two-sided orbit under $F^m$ is dense in $\Lambda$. Then $I$ is constant on $\Lambda$, by Lemma~\ref{l:graph} it is constant on an open set, and $\mathbb A$ is connected.
+\end{proof}
+
+\begin{proof}[Proof of Theorems~\ref{t:ellipse} and \ref{t:generic}]
+\leavevmode\phantomsection\label{par:Ssig}%
+Let $\Omega$ be a table for which $F$ has a horseshoe $\Lambda$ as in Proposition~\ref{p:horseshoe}. Choose $\rho<1$ such that $\mathbb A_\rho$ is a neighbourhood of $\bigcup_{i\le m}F^i(\Lambda)$. By Proposition~\ref{p:limit} and Lemma~\ref{l:transfer}, applied to $F_\sigma$, there is $\sigma_0>0$ such that for $0<\sigma<\sigma_0$ there is a compact set $\Lambda_\sigma$ with $F_\sigma^m(\Lambda_\sigma)=\Lambda_\sigma$ and the full two-sided shift on two symbols as a factor. The map $F_\sigma$ is the first return map to the section $\{h(W)=\eta\}$ with increasing $h(W)$, in the coordinates $\iota_\sigma$. This is (2).
+
+By the variational principle there is an $F_\sigma^m$-invariant probability measure on $\Lambda_\sigma$ with entropy at least $\log2$. The average of its first $m$ images is $F_\sigma$-invariant and has entropy at least $(\log2)/m$ for $F_\sigma$. The return time is at most $T_0\sigma$. By Abramov's formula \cite{Ab} the corresponding invariant measure of the flow, which lives on the compact union of the solutions through $\bigcup_{i<m}F_\sigma^i(\Lambda_\sigma)$, has entropy at least $\log2/(mT_0\sigma)$ for the time-one map. This is (1) with $c_*=\log2/(mT_0)$.
+
+For (3) let $I$ be a real analytic integral, let $0<\sigma<\sigma_0$, and let $S_\sigma=\iota_\sigma(\R/4\Z\times(-\rho,\rho))$. This is a connected real analytic surface in $\mathcal M$, an open subset of the surface $\{H=\log\sigma,\ h(W)=\eta\}$; recall that $h$ and $H$ are real analytic in the interior. Choose a sequence of symbols whose two-sided orbit under the shift is dense, a point of $\Lambda_\sigma$ over it, and let $\mathcal K$ be the closure of its two-sided $F_\sigma^m$-orbit. The factor map sends $\mathcal K$ onto the full shift, and $I$ is constant on $\iota_\sigma(\mathcal K)$. By Lemma~\ref{l:graph}, applied to $\iota_\sigma F_\sigma^m\iota_\sigma^{-1}$, $I$ is constant on an open subset of $S_\sigma$, hence on $S_\sigma$. Together with the flow, $I$ is constant on an open subset of $\{H=\log\sigma\}$ which contains $S_\sigma$, so $dI\wedge dH=0$ on $S_\sigma$ and along the solutions through it. For $0<\sigma<\sigma_0$ these points form a nonempty open subset of $\mathcal M$. Since $\mathcal M$ is connected, $dI\wedge dH=0$ everywhere.
+
+By the proof of Theorem~\ref{t:billiard} this applies to $\mathcal E_b$ for $b\in(0,1)\setminus\mathfrak F$ and to an open dense set of tables.
+\end{proof}
+
+\section*{Open problems}
+\emph{Exceptional ellipses.} Is $\mathfrak F$ empty? By Proposition~\ref{p:discrete} an exceptional $b$ would be an isolated parameter at which the stable and unstable curves of the two orientations of the long axis coincide. The second variation along the vertical chord does not exclude this for $b$ near $1$, because the left side of \eqref{e:neg} tends to zero.
+
+\emph{All tables.} Is the vortex billiard nonintegrable in every table other than a disk? Section~\ref{s:generic} perturbs the table and gives no criterion for a given one. The same question can be asked for other delays \cite{Open}.
+
+\emph{Size of the chaotic set.} The entropy found here is carried by a set of measure zero. Does the dipole have positive metric entropy on an energy level? A horseshoe gives no information on this.
+
+\emph{Large separation.} The result concerns small $\sigma$. The energy levels of the pair are compact for all energies \cite{FW}. What happens when the two vortices are far apart? Then \eqref{e:energy} does not force the pair to be a dipole in the interior, and there is no limiting billiard.
+
+\emph{Rate of convergence.} Proposition~\ref{p:limit} gives no rate. Is $F_\sigma-F=O(\sigma)$ on compact subsets, and does the convergence hold in $C^1$? The estimate \eqref{e:gapdot} controls the heights but not their derivatives with respect to the initial data.
+
+\section*{Acknowledgments}
+This work was done with AI agents, OpenAI Codex and Claude (Anthropic), connected to Math Brain~\cite{MathBrainRepo}, a research memory that Claude and Codex agents have built, and working inside the Brain framework~\cite{BrainFramework}; see also the Math Brain paper~\cite{MathBrainPaper}. The research atlas of Math Brain is at \url{https://yspennstate.github.io/math-brain/}.
+
+\section*{Code and data availability}
+\begin{sloppypar}
+The source and PDF of this paper, and the script which draws the figures, are at \url{https://github.com/yspennstate/vortex-dipole-chaos-ellipses}. Math Brain is described at \url{https://github.com/yspennstate/math-brain-public}. The proofs do not rely on computer calculation.
+\end{sloppypar}
+
+\section*{Funding}
+This work was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation program (grant agreement No.~101041711). It was also supported by Convex Nexus Capital, by the Israel Science Foundation (grant 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Convex Nexus Capital and has a management role at Convex Nexus Capital.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This paper is part of a broader research project on AI proving mathematical problems. The author chose the research direction, asked for the work and directed it. OpenAI Codex agents proposed Theorems~\ref{t:ellipse}, \ref{t:generic} and~\ref{t:billiard} and wrote proofs of all steps in notes. A Claude Sonnet 5.5 (Anthropic) agent checked parts of these proofs and tested the inequality \eqref{e:neg} numerically. A Claude Opus 5.6 agent checked all proofs, gave the proofs of Lemma~\ref{l:unique} and Lemma~\ref{l:graph} in the present form, searched the literature, computed the figures and wrote the paper. A Claude Sonnet 5.6 agent then revised the abstract and introduction, edited the manuscript to refer to three of the figures, and updated one citation. A second Claude Sonnet 5.6 agent checked the proofs and added one inequality in Section~\ref{s:ellipse}. The bibliography was compared with the records of Crossref and arXiv. No step of the proofs rests on a computer calculation, and the theorems have not been formally verified. The agents used Math Brain~\cite{MathBrainRepo,MathBrainPaper} to keep notes and intermediate results and the Brain framework~\cite{BrainFramework} to organize their work.
+
+The paper rests on work of others. The wall law of a vortex dipole and the pensive billiard are due to Drivas, Glukhovskiy and Khesin~\cite{DGK}; the limit map was also derived by F\'ejoz and Wang~\cite{FW}, whose question on the integrability of the dipole is one motivation of this paper. The variational method goes back to Aubry and Mather. The horseshoe theorem is due to Katok~\cite{Ka}. The new statements are Theorems~\ref{t:ellipse}, \ref{t:generic} and \ref{t:billiard} with the constructions which prove them, and the uniform convergence in Proposition~\ref{p:limit}. The author takes full responsibility for the content of the paper.
+
+\begin{thebibliography}{99}
+\bibitem{Ab} \raggedright L. M. Abramov, On the entropy of a flow, Dokl. Akad. Nauk SSSR 128 (1959), 873--875.
+\bibitem{Open} \raggedright B. Albach, J.-F. Barraud, M. Bialy, J. Bimmermann, A. Ch\'avez C\'aliz, M. Damian, L. Deschamps, U. Hryniewicz, V. Humili\`ere, B. Khesin, L. Maier, A. Moreno, A. Oancea, O. Paris-Romaskevich, A. Sorrentino and S. Tabachnikov, Open problems in billiards and quantitative symplectic geometry, 2026. arXiv:2602.12896
+\bibitem{An} \raggedright S. B. Angenent, A remark on the topological entropy and invariant circles of an area preserving twistmap, in: Twist Mappings and Their Applications, IMA Vol. Math. Appl. 44, Springer, 1992, 1--5. doi:10.1007/978-1-4613-9257-6\_1
+\bibitem{Ba} \raggedright V. Bangert, Mather sets for twist maps and geodesics on tori, Dynamics Reported 1 (1988), 1--56. doi:10.1007/978-3-322-96656-8\_1
+\bibitem{BC} \raggedright S. Barbieri and A. Clarke, Existence and nonexistence of invariant curves of coin billiards, Nonlinearity 38 (2025), 125015. doi:10.1088/1361-6544/ae2374
+\bibitem{CF} \raggedright L. A. Caffarelli and A. Friedman, Convexity of solutions of semilinear elliptic equations, Duke Math. J. 52 (1985), 431--456. doi:10.1215/s0012-7094-85-05221-4
+\bibitem{DGK} \raggedright T. D. Drivas, D. Glukhovskiy and B. Khesin, Pensive billiards, point vortices, and the silver ratio, Forum Math. Sigma 13 (2025), e171. doi:10.1017/fms.2025.10119, arXiv:2408.03279
+\bibitem{FW} \raggedright J. F\'ejoz and Q. Wang, On the dynamics of two vortices in a domain, 2026. arXiv:2611.37638
+\bibitem{Ka} \raggedright A. Katok, Lyapunov exponents, entropy and periodic orbits for diffeomorphisms, Publ. Math. IH\'ES 51 (1980), 137--173. doi:10.1007/bf02684777
+\bibitem{KH} \raggedright A. Katok and B. Hasselblatt, Introduction to the modern theory of dynamical systems, Cambridge University Press, 1995. doi:10.1017/cbo9780511809187
+\bibitem{KP} \raggedright S. G. Krantz and H. R. Parks, A primer of real analytic functions, second edition, Birkh\"auser, 2002. doi:10.1007/978-0-8176-8134-0
+\bibitem{Li} \raggedright C. C. Lin, On the motion of vortices in two dimensions. I. Existence of the Kirchhoff--Routh function, Proc. Nat. Acad. Sci. U.S.A. 27 (1941), 570--575. doi:10.1073/pnas.27.12.570
+\bibitem{LKP} \raggedright H. H. Luithardt, J. B. Kadtke and G. Pedrizzetti, Chaotic capture of vortices by a moving body. II. Bound pair model, Chaos 4 (1994), 681--691. doi:10.1063/1.166045
+\bibitem{Ma} \raggedright J. N. Mather, Variational construction of connecting orbits, Ann. Inst. Fourier 43 (1993), 1349--1386. doi:10.5802/aif.1377
+\bibitem{Ru} \raggedright D. Ruelle, An inequality for the entropy of differentiable maps, Bol. Soc. Brasil. Mat. 9 (1978), 83--87. doi:10.1007/bf02584795
+\bibitem{ShC} \raggedright Y. Shmalo, Point vortices reaching the boundary of a convex domain, 2026. \url{https://doi.org/10.5281/zenodo.25805786}, \url{https://github.com/yspennstate/point-vortices-reaching-the-boundary}
+\bibitem{ZF} \raggedright L. Zannetti and P. Franzese, The non-integrability of the restricted problem of two vortices in closed domains, Physica D 76 (1994), 99--109. doi:10.1016/0167-2789(94)90253-4
+\bibitem{MathBrainRepo} \raggedright Y.~Shmalo, \emph{Math research brain}, public description of the method, 2026, commit \texttt{1c676c4}. \url{https://github.com/yspennstate/math-brain-public}
+\bibitem{MathBrainPaper} \raggedright Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, 2026. \url{https://doi.org/10.5281/zenodo.24156239}, \url{https://github.com/yspennstate/math-brain-shared-auditable-memory}, commit \texttt{c21d1a2}.
+\bibitem{BrainFramework} \raggedright Y.~Shmalo, \emph{Brain Framework}, public description of the method, 2026, commit \texttt{f9dc6db}. \url{https://github.com/yspennstate/brain-framework-public}
+\end{thebibliography}
+
+\clearpage
+\section*{Table of notation}\phantomsection\label{app:notation}
+\begingroup\small\pdflinkmargin=0pt\relax\setlength{\tabcolsep}{9pt}\renewcommand{\arraystretch}{2.0}
+\begin{longtable}{>{\raggedright\arraybackslash}p{0.22\textwidth}>{\raggedright\arraybackslash}p{0.41\textwidth}p{0.07\textwidth}p{0.13\textwidth}}
+Symbol & Meaning & Section & Defined in\\ \hline\endhead
+$\Omega$, $\partial\Omega$ & a table, that is, a domain bounded by a smooth curve of positive curvature, and its boundary & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[par:system]{p.~\pageref*{par:system}}\\[4pt]
+$G$, $\gamma$, $B$ & $2\pi$ times the Dirichlet Green function, its regular part, and $B(z)=\gamma(z,z)$ & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[par:system]{p.~\pageref*{par:system}}\\[4pt]
+$P$, $W$ & the vortices of strengths $1$ and $-1$ and their positions & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[e:system]{p.~\pageref*{e:system}}\\[4pt]
+$H$, $\sigma$, $J$ & the energy, the number with $H=\log\sigma$, and the rotation by $\pi/2$ & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[e:system]{p.~\pageref*{e:system}}\\[4pt]
+$\mathcal M$ & the phase space of the pair & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[e:system]{p.~\pageref*{e:system}}\\[4pt]
+$\mathcal E_b$, $b$ & the ellipse with half axes $1$ and $b$ & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[t:ellipse]{p.~\pageref*{t:ellipse}}\\[4pt]
+$\mathfrak F$ & the exceptional set of axis ratios, those which fill & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[t:ellipse]{p.~\pageref*{t:ellipse}}\\[4pt]
+$\sigma_0$, $c_*$ & the bound for $\sigma$ and the constant of the entropy bound & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[t:ellipse]{p.~\pageref*{t:ellipse}}\\[4pt]
+$I$ & a real analytic first integral & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[t:ellipse]{p.~\pageref*{t:ellipse}}\\[4pt]
+$r(x)$, $Q$, $\mathbf t$ & parametrization of $\partial\Omega$ of period $4$, its speed, and the unit tangent & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[par:param]{p.~\pageref*{par:param}}\\[4pt]
+$\mathbb A$, $(x,p)$, $v$ & the annulus of flights, its coordinates, and the direction of a flight & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[par:param]{p.~\pageref*{par:param}}\\[4pt]
+$F$, $s$, $c$, $D(c)$ & the vortex billiard, the label of the point of impact, the tangential component there, and the function in the slide & \hyperref[s:intro]{\S\ref*{s:intro}} & \hyperref[e:F]{p.~\pageref*{e:F}}\\[4pt]
+$g$ & the cost of a slide as a function of one variable & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[par:g]{p.~\pageref*{par:g}}\\[4pt]
+$\mathfrak m$, (U) & maximum over pairs of boundary points, and the condition that the maximal pair is unique & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[e:pairs]{p.~\pageref*{e:pairs}}\\[4pt]
+$x^\pm$, $y^\pm$, $\mathcal X$, $\mathcal Y$ & labels of the maximal pair and the two intervals of sites & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[par:arcs]{p.~\pageref*{par:arcs}}\\[4pt]
+$\mathsf A$, $\mathsf B$ & costs of a chord and of a slide & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[e:costs]{p.~\pageref*{e:costs}}\\[4pt]
+$\Lambda$ (Lemma~\ref*{l:cross}) & length of a chord & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[l:cross]{p.~\pageref*{l:cross}}\\[4pt]
+$\omega$, $x_i$, $y_i$, $\omega^\pm$ & a chain, its sites, and the two constant chains & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[par:chain]{p.~\pageref*{par:chain}}\\[4pt]
+$v_i$, $p_i$, $c_i$ & direction of chord $i$ and its tangential components at the two ends & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[l:orbit]{p.~\pageref*{l:orbit}}\\[4pt]
+$\mathsf w$, $\mathsf v$, $e(x,y)$ & minimal costs with one site fixed and half of their sum & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[par:d]{p.~\pageref*{par:d}}\\[4pt]
+$\mathsf d$, $\mathsf R$ & the correction term and the nonnegative cost of a step & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[e:R]{p.~\pageref*{e:R}}\\[4pt]
+$\mathcal C^+$ & least cost of an ascending connection & \hyperref[s:action]{\S\ref*{s:action}} & \hyperref[p:connect]{p.~\pageref*{p:connect}}\\[4pt]
+$M$, $\mathcal K_0$ (Section~\ref*{s:coding}) & length of a run and the coded invariant set & \hyperref[s:coding]{\S\ref*{s:coding}} & \hyperref[p:coding]{p.~\pageref*{p:coding}}\\[4pt]
+$a$, $a'$, $\kappa$, $\bar\omega$ & the cuts for the two directions, the distance kept from them, and the comparison chain & \hyperref[s:coding]{\S\ref*{s:coding}} & \hyperref[par:cuts]{p.~\pageref*{par:cuts}}\\[4pt]
+$\varphi_b$, $T_b$ & the sites $y_0$ and $x_1$ as functions of $x_0$ & \hyperref[s:ellipse]{\S\ref*{s:ellipse}} & \hyperref[l:fill]{p.~\pageref*{l:fill}}\\[4pt]
+$b_n$, $b_*$ & a sequence of axis ratios which fill and its limit & \hyperref[s:ellipse]{\S\ref*{s:ellipse}} & \hyperref[l:fill]{p.~\pageref*{l:fill}}\\[4pt]
+$\theta$, $\mathsf s$, $\mathsf c$, $\lambda$, $q$ & angle of the end of the vertical chord, its sine and cosine, $(\mathsf s^2+b^2\mathsf c^2)^{1/2}$ and $b\cot\theta$ & \hyperref[s:ellipse]{\S\ref*{s:ellipse}} & \hyperref[p:vertical]{p.~\pageref*{p:vertical}}\\[4pt]
+$\Phi_b$, $\mathsf a$, $\mathsf k$, $\Lambda_0$ & the map on pairs of sites, second derivatives of $\mathsf A$ at a corner, and a multiplier & \hyperref[s:ellipse]{\S\ref*{s:ellipse}} & \hyperref[par:step]{p.~\pageref*{par:step}}\\[4pt]
+$\dot x_i$, $\dot y_i$ & derivatives of the sites along the graph & \hyperref[s:ellipse]{\S\ref*{s:ellipse}} & \hyperref[par:step]{p.~\pageref*{par:step}}\\[4pt]
+$\xi_0$, $\xi_1$, $\xi_1'$, $j$ & abscissas used in the continuation and the number of iterates & \hyperref[s:ellipse]{\S\ref*{s:ellipse}} & \hyperref[par:step]{p.~\pageref*{par:step}}\\[4pt]
+$\varphi_b^u$, $\varphi_b^s$ & functions which describe the unstable and the stable curve & \hyperref[s:ellipse]{\S\ref*{s:ellipse}} & \hyperref[par:step]{p.~\pageref*{par:step}}\\[4pt]
+$\psi$, $\mathsf U$, $\mathsf V$ & the map $T_b\circ\varphi_b^{-1}$ and the two potentials & \hyperref[s:ellipse]{\S\ref*{s:ellipse}} & \hyperref[par:calib]{p.~\pageref*{par:calib}}\\[4pt]
+$\mathcal T$, $\mathfrak h$ & the space of tables and the support function & \hyperref[s:generic]{\S\ref*{s:generic}} & \hyperref[par:space]{p.~\pageref*{par:space}}\\[4pt]
+$K$, $z$, $\epsilon$, $\Omega_\epsilon$, $r_\epsilon$ & interval and point of the perturbation, its size, the perturbed table and its parametrization & \hyperref[s:generic]{\S\ref*{s:generic}} & \hyperref[l:bump]{p.~\pageref*{l:bump}}\\[4pt]
+$\mathcal U_n$, $s_0$, $t_0$, $s_1$, $t_1$, $K'$ & sets of tables, labels of maximal pairs, and the second interval & \hyperref[s:generic]{\S\ref*{s:generic}} & \hyperref[l:unique]{p.~\pageref*{l:unique}}\\[4pt]
+$\omega^\uparrow$, $\omega^\downarrow$, $\omega_\epsilon$, $\mathsf S$ & chosen minimal connections, those of the perturbed table, and the total action of a connection & \hyperref[s:generic]{\S\ref*{s:generic}} & \hyperref[p:gaps]{p.~\pageref*{p:gaps}}\\[4pt]
+$m$, $\Lambda$, $\mu$ & the iterate and the hyperbolic set of the horseshoe, and an invariant measure & \hyperref[s:horseshoe]{\S\ref*{s:horseshoe}} & \hyperref[p:horseshoe]{p.~\pageref*{p:horseshoe}}\\[4pt]
+$\mathcal N$, $F_1$, $\zeta$, $\Lambda_1$ & neighbourhood of the horseshoe, a map close to $F$, the closeness needed, and its invariant set & \hyperref[s:horseshoe]{\S\ref*{s:horseshoe}} & \hyperref[l:transfer]{p.~\pageref*{l:transfer}}\\[4pt]
+$f$, $f_1$, $\Lambda^0$, $\Lambda^1$ (Lemma~\ref*{l:transfer}) & the iterates $F^m$ and $F_1^m$ and the partition of $\Lambda$ by the symbol & \hyperref[s:horseshoe]{\S\ref*{s:horseshoe}} & \hyperref[l:transfer]{p.~\pageref*{l:transfer}}\\[4pt]
+$z_i$, $u_i$, $A_i$, $L$, $C_0$, $\varrho$ & a periodic orbit, displacements, derivatives, the linear operator, the bound of its inverse, and a radius & \hyperref[s:horseshoe]{\S\ref*{s:horseshoe}} & \hyperref[l:transfer]{p.~\pageref*{l:transfer}}\\[4pt]
+$h$, $\kappa$ (Section~\ref*{s:dipole}) & half of the conformal radius and the curvature of the boundary & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[par:h]{p.~\pageref*{par:h}}\\[4pt]
+$f$ (Section~\ref*{s:dipole}) & a conformal map of the unit disk onto $\Omega$ & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[l:height]{p.~\pageref*{l:height}}\\[4pt]
+$\rho$, $\mathbb A_\rho$, $\eta$ & bound for the tangential component, the closed annulus, and the level of the section & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[par:sect]{p.~\pageref*{par:sect}}\\[4pt]
+$w_\eta$, $\iota_\sigma$ & point of a flight on the section and the state of the pair there & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[par:sect]{p.~\pageref*{par:sect}}\\[4pt]
+$\sigma_1$, $T_0$, $F_\sigma$, $\mathsf z$ & bound for $\sigma$, bound for the return time in units of $\sigma$, the return map, and a point of $\mathbb A_\rho$ & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[p:limit]{p.~\pageref*{p:limit}}\\[4pt]
+$r$, $R$, $h_P$, $h_W$ & the vector $P-W$, its length, and the heights of $P$ and $W$ & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[par:Q]{p.~\pageref*{par:Q}}\\[4pt]
+$\zeta_1$, $\zeta_2$, $\mathcal Q$, $\varpi$ & preimages of $P$ and $W$ in the disk, the conformally normalized distance, and $\sigma^2/\mathcal Q^2$ & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[par:Q]{p.~\pageref*{par:Q}}\\[4pt]
+$\tau$, $s'$, $v'$, $h_0$, $C$ & the time $t/\sigma$, label and direction after the slide, height of the collar, and a constant & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[par:Q]{p.~\pageref*{par:Q}}\\[4pt]
+$c_0$, $M$ (Section~\ref*{s:dipole}) & the number $(1+\abs c)/2$ and the bound for the time in the collar & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[e:gapdot]{p.~\pageref*{e:gapdot}}\\[4pt]
+$K_0$, $c_1$ & constants of the two legs & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[par:legs]{p.~\pageref*{par:legs}}\\[4pt]
+$C_1$, $\ell_P$, $\ell_W$, $\Delta$ & constant of the layer, positions of $P$ and $W$ along the wall, and $\ell_W-\ell_P$ & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[par:layer]{p.~\pageref*{par:layer}}\\[4pt]
+$\delta_1$ & size of the two ends of the layer & \hyperref[s:dipole]{\S\ref*{s:dipole}} & \hyperref[par:limit]{p.~\pageref*{par:limit}}\\[4pt]
+$S$, $\mathcal V$, $\mathcal K$, $\mathcal K^0$, $\mathcal K^1$, $\mathcal Z$ & an analytic surface, an open set, an invariant compact set, its two parts by the symbol with index $0$, and a level set of $I$ & \hyperref[s:proofs]{\S\ref*{s:proofs}} & \hyperref[l:graph]{p.~\pageref*{l:graph}}\\[4pt]
+$V$, $e_i$, $k$, $n$, $E_n$ & finite set of points, arcs, their number, length of words, and the set of points which stay in the arcs & \hyperref[s:proofs]{\S\ref*{s:proofs}} & \hyperref[l:graph]{p.~\pageref*{l:graph}}\\[4pt]
+$\Lambda_\sigma$, $S_\sigma$ & the invariant set of $F_\sigma^m$ and the section in the phase space & \hyperref[s:proofs]{\S\ref*{s:proofs}} & \hyperref[par:Ssig]{p.~\pageref*{par:Ssig}}\\[4pt]
+\end{longtable}\endgroup
+\end{document}
